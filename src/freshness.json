@@ -1,173 +1,172 @@
 {
-  "lastSuccessfulCheck": "2026-12-15T00:35:29.167506+00:00",
+  "lastSuccessfulCheck": "2026-12-15T06:50:26.730828+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "etsy-4601647881",
-      "status": "unverified",
-      "checkedAt": "2026-12-15",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:27:56Z"
-    },
-    {
-      "id": "feed-1f4f3b629560d7c4",
+      "id": "feed-0c87aa00d40fa533",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-1f76a9990182b6e4",
+      "id": "feed-193afb2c4699c29f",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2035fde09c12f283",
+      "id": "feed-1bbd3fa6bd8a8783",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2112d8c7b5951bd4",
+      "id": "feed-5b93168cf33a1ba8",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-22d60b7f9f227e14",
+      "id": "feed-5e44415ee3aa45ff",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-23183ecaf6e05911",
+      "id": "feed-6c8c16e7be9de556",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-25a4db511bbe79a4",
+      "id": "feed-86e4341f1fd691e2",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-26b38d502ae4f5fb",
+      "id": "feed-9c01ad42c76c4a1b",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-27bb806d8b0fe5a3",
+      "id": "feed-a3d4c23eb819b6ff",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-28e2cc98502701ba",
+      "id": "feed-e9c61b0881807372",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-295813bb58801846",
+      "id": "feed-32945fb00d48525a",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2a9e9f0ff4f2b059",
+      "id": "feed-33af7f2cb311bfee",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2ad07ef362a3ba87",
+      "id": "feed-3469c84347b8c021",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2b98fae887cb2e36",
+      "id": "feed-3655463105148b59",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2d381a5e434b39d2",
+      "id": "feed-373c932b6bd30066",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2d5521bd846c12dc",
+      "id": "feed-37d266084ed62aca",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-2f6629c4080cc9ea",
+      "id": "feed-3bdaee61443b2260",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-302bda854a831145",
+      "id": "feed-3c40332fb65f9270",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-308e42e7d85a9a5d",
+      "id": "feed-3cfc01c967f94581",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-30c5dd86c411f2ab",
+      "id": "feed-3dd614a4bf1c7456",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-31730d24355d0b3d",
+      "id": "feed-3f4c6a1b312774a4",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-323c6a761af9d3c7",
+      "id": "feed-4174927de1c1e722",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-15"
     },
     {
-      "id": "feed-324486d1306a5317",
+      "id": "feed-4488212991b20e62",
+      "status": "reachable",
+      "checkedAt": "2026-12-15",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-15"
+    },
+    {
+      "id": "feed-4799aa2f83e653df",
       "status": "reachable",
       "checkedAt": "2026-12-15",
       "lastConfirmedStatus": "reachable",
@@ -176,7 +175,7 @@
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-15T00:35:29.167506+00:00",
+  "lastAttempt": "2026-12-15T06:50:26.730828+00:00",
   "primaryStatus": "reachable",
-  "partialFailure": true
+  "partialFailure": false
 }

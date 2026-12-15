@@ -19,7 +19,17 @@
     "category": "seasonal",
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0260.webp",
-    "firstSeenAt": "2026-12-15"
+    "firstSeenAt": "2026-12-15",
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00",
+    "printable": {
+      "format": "JPG",
+      "paper": "A4",
+      "files": [
+        "https://hyeriming.com/downloads/squishy/squishy0260.jpg"
+      ],
+      "sourceUrl": "https://hyeriming.com/ko/print/squishy0260/",
+      "checkedAt": "2026-12-15"
+    }
   },
   {
     "id": "h-squishy0259",
@@ -41,7 +51,17 @@
     "category": "food",
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0259.webp",
-    "firstSeenAt": "2026-12-15"
+    "firstSeenAt": "2026-12-15",
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00",
+    "printable": {
+      "format": "JPG",
+      "paper": "A4",
+      "files": [
+        "https://hyeriming.com/downloads/squishy/squishy0259.jpg"
+      ],
+      "sourceUrl": "https://hyeriming.com/ko/print/squishy0259/",
+      "checkedAt": "2026-12-15"
+    }
   },
   {
     "id": "h-squishy0258",
@@ -63,7 +83,17 @@
     "category": "seasonal",
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0258.webp",
-    "firstSeenAt": "2026-12-15"
+    "firstSeenAt": "2026-12-15",
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00",
+    "printable": {
+      "format": "JPG",
+      "paper": "A4",
+      "files": [
+        "https://hyeriming.com/downloads/squishy/squishy0258.jpg"
+      ],
+      "sourceUrl": "https://hyeriming.com/ko/print/squishy0258/",
+      "checkedAt": "2026-12-15"
+    }
   },
   {
     "id": "h-squishy0257",
@@ -86,7 +116,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0257.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -95,7 +124,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0257/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0256",
@@ -118,7 +148,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0256.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -127,7 +156,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0256/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0255",
@@ -150,7 +180,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0255.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -159,7 +188,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0255/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0254",
@@ -182,7 +212,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0254.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -191,7 +220,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0254/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0253",
@@ -214,7 +244,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0253.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -223,7 +252,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0253/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0252",
@@ -246,7 +276,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0252.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -255,7 +284,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0252/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0251",
@@ -278,7 +308,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0251.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -287,7 +316,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0251/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0250",
@@ -310,7 +340,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0250.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -319,7 +348,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0250/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0249",
@@ -342,7 +372,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0249.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -351,7 +380,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0249/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0248",
@@ -374,7 +404,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0248.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -383,7 +412,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0248/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0247",
@@ -406,7 +436,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0247.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -415,7 +444,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0247/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0246",
@@ -438,7 +468,6 @@
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0246.webp",
     "firstSeenAt": "2026-12-15",
-    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
     "printable": {
       "format": "JPG",
       "paper": "A4",
@@ -447,7 +476,8 @@
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0246/",
       "checkedAt": "2026-12-15"
-    }
+    },
+    "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00"
   },
   {
     "id": "h-squishy0245",
@@ -3581,9 +3611,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0142.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0142/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0141",
@@ -3613,9 +3643,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0141.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0141/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0140",
@@ -3645,9 +3675,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0140.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0140/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0139",
@@ -3677,9 +3707,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0139.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0139/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0138",
@@ -3709,9 +3739,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0138.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0138/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0137",
@@ -3741,9 +3771,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0137.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0137/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0136",
@@ -3773,9 +3803,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0136.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0136/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0135",
@@ -3805,9 +3835,9 @@
         "https://hyeriming.com/downloads/squishy/squishy0135.jpg"
       ],
       "sourceUrl": "https://hyeriming.com/ko/print/squishy0135/",
-      "checkedAt": "2026-11-11"
+      "checkedAt": "2026-12-15"
     },
-    "detailCheckedAt": "2026-11-11T17:17:26.903912+00:00"
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00"
   },
   {
     "id": "h-squishy0134",
@@ -7445,7 +7475,31 @@
     "category": "play",
     "difficulty": "unknown",
     "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0246.webp",
-    "firstSeenAt": "2026-12-15"
+    "firstSeenAt": "2026-12-15",
+    "detailCheckedAt": "2026-12-15T06:50:26.730828+00:00",
+    "printable": {
+      "format": "JPG",
+      "paper": "A4",
+      "files": [
+        "https://hyeriming.com/downloads/squishy/squishy0246.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0247.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0248.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0249.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0250.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0251.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0252.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0253.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0254.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0255.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0256.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0257.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0258.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0259.jpg",
+        "https://hyeriming.com/downloads/squishy/squishy0260.jpg"
+      ],
+      "sourceUrl": "https://hyeriming.com/ko/print/squishySet0027/",
+      "checkedAt": "2026-12-15"
+    }
   },
   {
     "id": "h-squishySet0026",
