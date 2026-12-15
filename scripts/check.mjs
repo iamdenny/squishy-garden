@@ -49,3 +49,32 @@ for(const lang of config.locales){
  assert(detail.includes({ko:'이메일 입력 필요',en:'Email required',ja:'メールアドレスの入力が必要'}[lang]));
 }
 console.log('Verified compact initial cards, shared full-catalog loading and email requirement disclosures.');
+
+for(const lang of config.locales){
+ const guide=await readFile(`dist/${lang}/how-to-make/index.html`,'utf8');
+ assert(guide.includes(`rel="canonical" href="https://${config.domain}/${lang}/how-to-make/"`));
+ assert(guide.includes('"@type":"HowTo"'));
+ assert(guide.includes(`href="/${lang}/collections/free/"`));
+ const home=await readFile(`dist/${lang}/index.html`,'utf8');
+ assert(home.includes(`href="/${lang}/how-to-make/"`),'Home must link the how-to-make guide');
+ const detail=await readFile(`dist/${lang}/patterns/ryong-ditto-book/index.html`,'utf8');
+ assert(detail.includes(`href="/${lang}/how-to-make/"`),'Pattern pages must link the how-to-make guide');
+}
+const koGuide=await readFile('dist/ko/how-to-make/index.html','utf8');
+assert(koGuide.includes('<title>종이 스퀴시 만드는 법 |'));
+assert(koGuide.includes('<h1>종이 스퀴시 만드는 법</h1>'));
+const root=await readFile('dist/index.html','utf8');
+assert(root.includes('<html lang="ko">'));
+assert(root.includes(`rel="canonical" href="https://${config.domain}/ko/"`));
+assert(root.includes("location.replace('/ko/')"));
+for(const lang of config.locales)assert(root.includes(`hreflang="${lang}" href="https://${config.domain}/${lang}/"`));
+assert(root.includes('href="/en/"')&&root.includes('href="/ja/"'),'Root must keep other-language links');
+for(const lang of config.locales){
+ for(const id of ['sanrio','pokemon']){
+  const page=await readFile(`dist/${lang}/collections/${id}/index.html`,'utf8');
+  assert(page.includes({ko:'권리는 각 권리자에게',en:'belong to their respective rights holders',ja:'権利は各権利者に帰属'}[lang]),`${id} must carry the character-IP notice`);
+ }
+ const cats=await readFile(`dist/${lang}/collections/cats/index.html`,'utf8');
+ assert(!cats.includes({ko:'권리는 각 권리자에게',en:'belong to their respective rights holders',ja:'権利は各権利者に帰属'}[lang]),'Non-IP collections must not carry the notice');
+}
+console.log('Verified how-to-make guide, Korean-default root and character-IP collection notices.');
