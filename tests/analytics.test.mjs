@@ -18,7 +18,7 @@ test('analytics requires adult and analytics consent, strips URL query, and dedu
 });
 test('original-file click is distinct from creator visit and uses no URL or filename parameter',()=>{
  const {ctx,sent}=harness();let handler;ctx.document.addEventListener=(_,fn)=>handler=fn;
- const start=app.indexOf("document.addEventListener('click',e=>{const original=");
+ const start=app.indexOf("document.addEventListener('click',e=>{const cardLink=");
  vm.runInContext(app.slice(start,app.indexOf('\nfunction updateSaves',start)),ctx);
  handler({target:{closest:selector=>selector==='[data-original-file]'?{dataset:{originalFile:'h-squishy0145',fileIndex:'2'}}:null}});
  assert.equal(sent.length,1);assert.equal(sent[0][1],'original_open');assert.equal(sent[0][2].file_index,2);assert.equal(sent[0][2].file_name,undefined);
@@ -37,4 +37,21 @@ test('printing has a bounded analytics wait, exactly-once callback and immediate
  assert.equal(sent.length,1);assert.equal(printed,0);timers[0]();assert.equal(printed,1);sent[0][2].event_callback();assert.equal(printed,1);
  ctx.consent='no';vm.runInContext('requestPrint()',ctx);assert.equal(printed,2);assert.equal(sent.length,1);
  ctx.consent='yes';ctx.window.gtag=()=>{throw Error('blocked')};vm.runInContext('requestPrint()',ctx);assert.equal(printed,3);
+});
+
+test('card click records pattern_click with id and category only',()=>{
+ const {ctx,sent}=harness();let handler;ctx.document.addEventListener=(_,fn)=>handler=fn;
+ const start=app.indexOf("document.addEventListener('click',e=>{const cardLink=");
+ vm.runInContext(app.slice(start,app.indexOf('\nfunction updateSaves',start)),ctx);
+ handler({target:{closest:selector=>selector==='[data-pattern-click]'?{dataset:{patternClick:'h-squishy0145',category:'food'}}:null}});
+ assert.equal(sent.length,1);assert.equal(sent[0][1],'pattern_click');
+ assert.equal(sent[0][2].pattern_id,'h-squishy0145');assert.equal(sent[0][2].category,'food');
+});
+
+test('shared collection ids are validated, deduplicated and capped',()=>{
+ const start=app.indexOf('function parseCollectionIds(');
+ const ctx=vm.createContext({location:{origin:'https://squishy.iamdenny.com',pathname:'/ko/'}});
+ vm.runInContext(app.slice(start,app.indexOf("const data=document.querySelector('#catalog-data');",start)),ctx);
+ assert.deepEqual([...vm.runInContext("parseCollectionIds('a-1,b_2,a-1,../etc,has space,,ok3')",ctx)],['a-1','b_2','ok3']);
+ assert.equal(vm.runInContext("collectionShareUrl(['a-1','b_2'])",ctx),'https://squishy.iamdenny.com/ko/?collection=a-1,b_2#catalog');
 });

@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import {readFile} from 'node:fs/promises';
 import {selectItems} from '../src/search.mjs';
 const app=await readFile(new URL('../src/app.js',import.meta.url),'utf8');
-const searchUI=app.slice(app.indexOf("const data=document.querySelector('#catalog-data');"),app.indexOf("const apiPattern=document.querySelector('#api-pattern');"));
+const searchUI=app.slice(app.indexOf('function parseCollectionIds('),app.indexOf("const apiPattern=document.querySelector('#api-pattern');"));
 function setup(){
  const nodes=new Map();
  const node=key=>{if(!nodes.has(key))nodes.set(key,{textContent:'',value:'all',hidden:false,dataset:{},attributes:{},setAttribute(k,v){this.attributes[k]=v},addEventListener(){},replaceChildren(...children){this.children=children},append(child){(this.children??=[]).push(child)},focus(){}});return nodes.get(key)};
