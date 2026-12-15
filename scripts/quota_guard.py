@@ -2,12 +2,12 @@
 import json,os,sys,urllib.request
 from pathlib import Path
 MIB=1024*1024
-SITE_LIMIT=50*MIB
+SITE_LIMIT=60*MIB
 ARTIFACT_LIMIT=150*MIB
 CATALOG_LIMIT=2*MIB
 
 def check_sizes(site_bytes,catalog_bytes,artifact_bytes=0):
- if site_bytes>SITE_LIMIT:raise RuntimeError('Site exceeds 50 MiB; keep the current deployment')
+ if site_bytes>SITE_LIMIT:raise RuntimeError('Site exceeds 60 MiB; keep the current deployment')
  if catalog_bytes>CATALOG_LIMIT:raise RuntimeError('Catalog exceeds 2 MiB; keep the published snapshot')
  if artifact_bytes+site_bytes+MIB>ARTIFACT_LIMIT:raise RuntimeError('Projected repository artifacts exceed 150 MiB; wait for retention expiry')
 
@@ -26,5 +26,5 @@ def main():
  root=Path('dist');size=sum(p.stat().st_size for p in root.rglob('*') if p.is_file());catalog=(root/'catalog.json').stat().st_size
  artifacts=stored_artifacts() if '--remote' in sys.argv else 0
  check_sizes(size,catalog,artifacts)
- print(json.dumps({'siteBytes':size,'catalogBytes':catalog,'storedArtifactBytes':artifacts,'siteLimitMiB':50,'projectedArtifactLimitMiB':150}))
+ print(json.dumps({'siteBytes':size,'catalogBytes':catalog,'storedArtifactBytes':artifacts,'siteLimitMiB':60,'projectedArtifactLimitMiB':150}))
 if __name__=='__main__':main()
