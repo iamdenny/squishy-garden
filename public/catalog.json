@@ -1,74 +1,74 @@
 {
   "schemaVersion": 1,
-  "revision": "ba31bf0e5bbd939d4da25bc353ef996b18cf52c32cfe99df384c0e9baaa8cf49",
-  "generatedAt": "2026-11-21T02:36:37.466Z",
-  "updatedAt": "2026-11-21T02:32:09.667416+00:00",
+  "revision": "07c617ee3a0f2793090f7aeb17c1fcb44d99c02cdde91229105d9916ceadfd7e",
+  "generatedAt": "2026-12-15T00:39:06.514Z",
+  "updatedAt": "2026-12-15T00:35:29.167506+00:00",
   "health": {
-    "lastAttempt": "2026-11-21T02:32:09.667416+00:00",
+    "lastAttempt": "2026-12-15T00:35:29.167506+00:00",
     "primaryStatus": "reachable",
     "discovery": [
       {
         "sourceId": "gripipi",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 1
       },
       {
         "sourceId": "rosazzing",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 14
       },
       {
         "sourceId": "ryong",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "sunny",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 3
       },
       {
         "sourceId": "zzoangland",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 10
       },
       {
         "sourceId": "morongborong",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 6
       },
       {
         "sourceId": "leesaem",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "doran",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
-        "matchingItems": 64
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
+        "matchingItems": 66
       },
       {
         "sourceId": "squishyguide",
         "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
-        "matchingItems": 129
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
+        "matchingItems": 135
       },
       {
         "sourceId": "squishyidea",
-        "status": "reachable",
-        "checkedAt": "2026-11-21T02:35:52.596755+00:00",
-        "matchingItems": 17
+        "status": "unverified",
+        "checkedAt": "2026-12-15T00:37:41.727972+00:00",
+        "reason": "HTTPError"
       }
     ],
-    "pendingReview": 104
+    "pendingReview": 107
   },
   "items": [
     {
@@ -86,7 +86,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -118,7 +118,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -150,7 +150,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -182,7 +182,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -214,7 +214,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -491,7 +491,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -523,7 +523,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -616,7 +616,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -648,7 +648,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -680,7 +680,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -720,7 +720,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -752,7 +752,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -784,7 +784,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -2600,8 +2600,8 @@
       "difficulty": "unknown",
       "access": "free",
       "rights": "source-only",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FW40gP%2FbtsOaeO6cLh%2FAAAAAAAAAAAAAAAAAAAAAN0ec6H_s2xTvxEF-qD6H0vBqTNmsYiwpj0M_2wUv9kP%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DxV%252F9mpoHErKos7wVLZkyKB2U0hg%253D",
-      "checkedAt": "2026-11-09",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FW40gP%2FbtsOaeO6cLh%2FAAAAAAAAAAAAAAAAAAAAAN0ec6H_s2xTvxEF-qD6H0vBqTNmsYiwpj0M_2wUv9kP%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D%252FOGAoYyfaI88FuI3kP8uEmQEW0Y%253D",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": "Fri, 23 May 2025 00:24:15 +0900",
       "tags": [
@@ -2611,19 +2611,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-feed-and-article-v1",
         "checkedAt": "2026-10-23T05:54:08.200603+00:00",
         "sourceUrl": "https://whitetree0415.tistory.com/6",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "h-squishySet0003",
@@ -3124,7 +3124,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-05-640004/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -3134,19 +3134,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:31:47.097022+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-05-640004",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-ac715689905c5255",
@@ -3376,7 +3376,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-11-640010/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -3386,19 +3386,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:34:00.056563+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-11-640010",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-11792fec8d536ecc",
@@ -3670,7 +3670,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-18-640017/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -3680,19 +3680,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:34:00.056563+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-18-640017",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-a41c9d2a3ec585cb",
@@ -4510,7 +4510,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-pineapple-paper-squishy/kawaii-pineapple-paper-squishy-cover.png?v=20260918-sq22-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -4520,19 +4520,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:48:48.808165+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-pineapple-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-84af042ea4bf0f9e",
@@ -4594,7 +4594,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/lilac-letter-l-paper-squishy/lilac-letter-l-paper-squishy-cover.png?v=20260918-sq22-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -4604,19 +4604,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:48:48.808165+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/lilac-letter-l-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-aa5841251ffcc2c3",
@@ -6064,7 +6064,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-47-640046/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6074,19 +6074,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:50:04.420985+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-47-640046",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-9f6ced93fb2ac5db",
@@ -6148,7 +6148,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-48-640047/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6158,19 +6158,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:50:04.420985+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-48-640047",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-d9bfbce2f1fa713a",
@@ -6232,7 +6232,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-49-640048/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6242,19 +6242,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:50:04.420985+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-49-640048",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-0eb60b570cbaa6c6",
@@ -6358,7 +6358,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-apple-paper-squishy/kawaii-apple-paper-squishy-cover.png?v=20260910-sq22-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6368,19 +6368,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:50:04.420985+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-apple-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-cdfb6d927f2f7a88",
@@ -6820,7 +6820,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-56-640055/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6830,19 +6830,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:50:41.412048+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-56-640055",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-3655463105148b59",
@@ -6988,7 +6988,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://dorandoan.com/worksheets/squishy-58-640057/opengraph-image",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -6998,19 +6998,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "doran",
         "checkedAt": "2026-10-23T14:50:41.412048+00:00",
         "sourceUrl": "https://dorandoan.com/worksheets/squishy-58-640057",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-edc021fb5476a657",
@@ -7114,7 +7114,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-caramel-flan-paper-squishy/kawaii-caramel-flan-paper-squishy-cover.png?v=20260830-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -7124,19 +7124,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:50:41.412048+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-caramel-flan-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-511987e5db75d046",
@@ -7366,7 +7366,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-pickle-jar-paper-squishy/kawaii-pickle-jar-paper-squishy-cover-card.webp",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -7376,19 +7376,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:50:41.412048+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-pickle-jar-paper-squishy",
-        "lastRecheckAt": "2026-11-09T01:01:23.436678+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T01:01:23.436678+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-0141a4579a2b7b8d",
@@ -8374,7 +8374,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/pastel-wrapped-butter-stick-paper-squishy/pastel-wrapped-butter-stick-paper-squishy-20261007-r1-cover.png?v=20261007-r1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -8384,19 +8384,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:51:55.719906+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/pastel-wrapped-butter-stick-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-2b98fae887cb2e36",
@@ -8416,7 +8416,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/long-yellow-butter-stick-paper-squishy/long-yellow-butter-stick-paper-squishy-20261007-r1-cover.png?v=20261007-r1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -8426,19 +8426,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:51:55.719906+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/long-yellow-butter-stick-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-c0f6de6bf0ebd8b8",
@@ -8794,7 +8794,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-koala-body-paper-squishy/kawaii-koala-body-paper-squishy-cover-v2.png?v=20260815-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -8804,19 +8804,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:51:55.719906+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-koala-body-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-ce1763858179dffc",
@@ -9802,7 +9802,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/frosted-toaster-pastry-paper-squishy/frosted-toaster-pastry-paper-squishy-cover.png?v=20260714-3",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -9812,19 +9812,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:53:05.467607+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/frosted-toaster-pastry-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-22d60b7f9f227e14",
@@ -9844,7 +9844,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/fruit-drink-pouch-paper-squishy/fruit-drink-pouch-paper-squishy-20261101-batch4-r6-cover.png?v=20261101-batch4-r6",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -9854,19 +9854,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:53:05.467607+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/fruit-drink-pouch-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-77cdd5e0567c7751",
@@ -10474,7 +10474,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/y2k-digital-camera-paper-squishy/y2k-digital-camera-paper-squishy-cover.png?v=20260713-1",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -10484,19 +10484,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:53:05.467607+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/y2k-digital-camera-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-eba2e4e32d8eb1e1",
@@ -12490,7 +12490,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-butter-coloring-template/mini-butter-coloring-template-20261019-butter-v5-cover.png?v=20261019-butter-v5",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -12500,19 +12500,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:55:14.316847+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/mini-butter-coloring-template",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-7781694fce35626d",
@@ -12826,7 +12826,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/sandy-pyramid-paper-squishy/sandy-pyramid-paper-squishy-cover.png?v=20261009-sq22-r3",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-23",
       "sourcePublishedAt": null,
       "tags": [
@@ -12836,19 +12836,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-23T14:55:14.316847+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/sandy-pyramid-paper-squishy",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "feed-9d8febd03c40d33d",
@@ -18087,7 +18087,7 @@
       "access": "free",
       "rights": "source-only",
       "thumbnail": "https://assets.squishyguide.com/assets/templates/retro-arcade-3d-template/retro-arcade-3d-template-20261028-batch1-r4-cover.png?v=20261028-batch1-r4",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-12-15",
       "firstSeenAt": "2026-10-24",
       "sourcePublishedAt": null,
       "tags": [
@@ -18097,19 +18097,19 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-09"
+        "lastConfirmedAt": "2026-12-15"
       },
       "verification": {
         "method": "approved-listing-and-file-v1",
         "sourceId": "squishyguide",
         "checkedAt": "2026-10-24T08:04:24.437857+00:00",
         "sourceUrl": "https://www.squishyguide.com/en/templates/retro-arcade-3d-template",
-        "lastRecheckAt": "2026-11-09T19:55:05.990527+00:00",
+        "lastRecheckAt": "2026-12-15T00:35:29.167506+00:00",
         "latestStatus": "verified"
       },
-      "lastCheckAttempt": "2026-11-09T19:55:05.990527+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "etsy-4579900453",
@@ -19044,7 +19044,7 @@
       ],
       "health": {
         "status": "unverified",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-15",
         "httpStatus": 403,
         "lastConfirmedStatus": "reachable",
         "lastConfirmedAt": "2026-10-24T08:27:56Z"
@@ -19057,7 +19057,7 @@
         "fileTypes": "1 PDF",
         "detail": "Listing reviewed in Chrome. The seller describes 30 festive character designs with matching fronts and backs, including Santa, gingerbread friends and winter animals. The single US Letter PDF has 20 printable pages: ten color pages and ten black-and-white pages showing the same designs. Paid instant download; counted as one bundle. No files were copied."
       },
-      "lastCheckAttempt": "2026-11-09T01:01:23.436678+00:00"
+      "lastCheckAttempt": "2026-12-15T00:35:29.167506+00:00"
     },
     {
       "id": "etsy-4540694237",
@@ -27705,6 +27705,846 @@
       "lastCheckAttempt": "2026-11-21T02:32:09.667416+00:00"
     },
     {
+      "id": "feed-1bbd3fa6bd8a8783",
+      "title": {
+        "ko": "크리스마스 버터 에디션 종스 도안 종이 스퀴시 무료 도안 공유",
+        "en": "크리스마스 버터 에디션 종스 도안 종이 스퀴시 무료 도안 공유",
+        "ja": "크리스마스 버터 에디션 종스 도안 종이 스퀴시 무료 도안 공유"
+      },
+      "titleLanguage": "ko",
+      "urls": {
+        "ko": "https://chohwa.tistory.com/426"
+      },
+      "creator": "쪼앙랜드 · zzoangland",
+      "kind": "external",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb7LK39%2FdJMcaiMyk5n%2FAAAAAAAAAAAAAAAAAAAAACcmxdZJSpUsiEtTV9zXPbAwcy2-fVEiyrxSerFl6nM6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DJAv8wUIVNk8FMQYxeuLA%252FHMm%252F8M%253D",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": "Fri, 11 Dec 2026 13:51:57 +0900",
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-feed-and-article-v1",
+        "sourceId": "zzoangland",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://chohwa.tistory.com/426"
+      }
+    },
+    {
+      "id": "feed-5e44415ee3aa45ff",
+      "title": {
+        "ko": "눈사람 스노볼 종이 스퀴시 도안",
+        "en": "눈사람 스노볼 종이 스퀴시 도안",
+        "ja": "눈사람 스노볼 종이 스퀴시 도안"
+      },
+      "titleLanguage": "ko",
+      "urls": {
+        "ko": "https://dorandoan.com/worksheets/squishy-66-640065"
+      },
+      "creator": "도란도안 · Doran Doan",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://dorandoan.com/worksheets/squishy-66-640065/opengraph-image",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "doran",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://dorandoan.com/worksheets/squishy-66-640065"
+      }
+    },
+    {
+      "id": "feed-e9c61b0881807372",
+      "title": {
+        "ko": "칸쵸 사랑의물약 종이 스퀴시 공유 무료 도안",
+        "en": "칸쵸 사랑의물약 종이 스퀴시 공유 무료 도안",
+        "ja": "칸쵸 사랑의물약 종이 스퀴시 공유 무료 도안"
+      },
+      "titleLanguage": "ko",
+      "urls": {
+        "ko": "https://chohwa.tistory.com/425"
+      },
+      "creator": "쪼앙랜드 · zzoangland",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbubgo6%2FdJMcab1a14Y%2FAAAAAAAAAAAAAAAAAAAAADTSTwxOQjQDqRS200VAJKe-sK1khcN_ALZxNCP_mdEq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DXNdGBpI%252BdwRvLBsZ3kyg9NUBKjw%253D",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": "Thu, 10 Dec 2026 12:45:52 +0900",
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-feed-and-article-v1",
+        "sourceId": "zzoangland",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://chohwa.tistory.com/425"
+      }
+    },
+    {
+      "id": "feed-0c87aa00d40fa533",
+      "title": {
+        "ko": "크리스마스 장식 공 종이 스퀴시",
+        "en": "크리스마스 장식 공 종이 스퀴시",
+        "ja": "크리스마스 장식 공 종이 스퀴시"
+      },
+      "titleLanguage": "ko",
+      "urls": {
+        "ko": "https://dorandoan.com/worksheets/squishy-65-640064"
+      },
+      "creator": "도란도안 · Doran Doan",
+      "kind": "external",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://dorandoan.com/worksheets/squishy-65-640064/opengraph-image",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "doran",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://dorandoan.com/worksheets/squishy-65-640064"
+      }
+    },
+    {
+      "id": "feed-9c01ad42c76c4a1b",
+      "title": {
+        "ko": "Six mini butter paper squishies",
+        "en": "Six mini butter paper squishies",
+        "ja": "Six mini butter paper squishies"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/mini-butter-paper-squishy-set"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-butter-paper-squishy-set/mini-butter-paper-squishy-set-20261215-trio-r2-cover.webp?v=20261215-trio-r2",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/mini-butter-paper-squishy-set"
+      }
+    },
+    {
+      "id": "feed-193afb2c4699c29f",
+      "title": {
+        "ko": "Pistachio chocolate paper squishy drawer",
+        "en": "Pistachio chocolate paper squishy drawer",
+        "ja": "Pistachio chocolate paper squishy drawer"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/pistachio-chocolate-paper-squishy-drawer"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/pistachio-chocolate-paper-squishy-drawer/pistachio-chocolate-paper-squishy-drawer-20261215-trio-r2-cover.webp?v=20261215-trio-r2",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/pistachio-chocolate-paper-squishy-drawer"
+      }
+    },
+    {
+      "id": "feed-6c8c16e7be9de556",
+      "title": {
+        "ko": "Lake fish Paper Squishy",
+        "en": "Lake fish Paper Squishy",
+        "ja": "Lake fish Paper Squishy"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/lake-fish-paper-squishy"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/lake-fish-paper-squishy/lake-fish-paper-squishy-20261121-fish-mouse-sign-trial-r1-cover.webp?v=20261121-fish-mouse-sign-trial-r1",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/lake-fish-paper-squishy"
+      }
+    },
+    {
+      "id": "feed-a3d4c23eb819b6ff",
+      "title": {
+        "ko": "유행하는 칸쵸 호빵 종이 스퀴시 무료 도안 (이름 도안 댓글 이벤트)",
+        "en": "유행하는 칸쵸 호빵 종이 스퀴시 무료 도안 (이름 도안 댓글 이벤트)",
+        "ja": "유행하는 칸쵸 호빵 종이 스퀴시 무료 도안 (이름 도안 댓글 이벤트)"
+      },
+      "titleLanguage": "ko",
+      "urls": {
+        "ko": "https://chohwa.tistory.com/422"
+      },
+      "creator": "쪼앙랜드 · zzoangland",
+      "kind": "external",
+      "category": "food",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FBcnl7%2FdJMcadxx4UF%2FAAAAAAAAAAAAAAAAAAAAAIOp6BJLh30NI3w97r1V28HGtbqVljntDtXAQ7PgThmv%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DKm7Qb%252FIcSbOQncrDkPwotnwwp%252F8%253D",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": "Tue, 8 Dec 2026 17:12:14 +0900",
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-feed-and-article-v1",
+        "sourceId": "zzoangland",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://chohwa.tistory.com/422"
+      }
+    },
+    {
+      "id": "feed-86e4341f1fd691e2",
+      "title": {
+        "ko": "Little mouse Paper Squishy",
+        "en": "Little mouse Paper Squishy",
+        "ja": "Little mouse Paper Squishy"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/little-mouse-paper-squishy"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/little-mouse-paper-squishy/little-mouse-paper-squishy-20261121-fish-mouse-sign-trial-r1-cover.webp?v=20261121-fish-mouse-sign-trial-r1",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/little-mouse-paper-squishy"
+      }
+    },
+    {
+      "id": "feed-5b93168cf33a1ba8",
+      "title": {
+        "ko": "Squishies for Sale desk sign",
+        "en": "Squishies for Sale desk sign",
+        "ja": "Squishies for Sale desk sign"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/squishies-for-sale-counter-sign"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/squishies-for-sale-counter-sign/squishies-for-sale-counter-sign-20261121-fish-mouse-sign-trial-r1-cover.webp?v=20261121-fish-mouse-sign-trial-r1",
+      "checkedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-15",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-15"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-15T00:38:25.692472+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/squishies-for-sale-counter-sign"
+      }
+    },
+    {
+      "id": "h-squishy0260",
+      "title": {
+        "ko": "리본 단 크리스마스 종",
+        "en": "Christmas Bell with Bow",
+        "ja": "リボン付きクリスマスベル"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0260/",
+        "en": "https://hyeriming.com/en/print/squishy0260/",
+        "ja": "https://hyeriming.com/ja/print/squishy0260/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0260.webp",
+      "firstSeenAt": "2026-12-15"
+    },
+    {
+      "id": "h-squishy0259",
+      "title": {
+        "ko": "트리 아이싱 쿠키",
+        "en": "Tree Iced Cookie",
+        "ja": "ツリーのアイシングクッキー"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0259/",
+        "en": "https://hyeriming.com/en/print/squishy0259/",
+        "ja": "https://hyeriming.com/ja/print/squishy0259/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0259.webp",
+      "firstSeenAt": "2026-12-15"
+    },
+    {
+      "id": "h-squishy0258",
+      "title": {
+        "ko": "크리스마스 아이싱 쿠키",
+        "en": "Christmas Iced Cookie",
+        "ja": "クリスマスアイシングクッキー"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0258/",
+        "en": "https://hyeriming.com/en/print/squishy0258/",
+        "ja": "https://hyeriming.com/ja/print/squishy0258/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0258.webp",
+      "firstSeenAt": "2026-12-15"
+    },
+    {
+      "id": "h-squishy0257",
+      "title": {
+        "ko": "호랑가시나무 산타 모자",
+        "en": "Santa Hat with Holly",
+        "ja": "ヒイラギのサンタ帽"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0257/",
+        "en": "https://hyeriming.com/en/print/squishy0257/",
+        "ja": "https://hyeriming.com/ja/print/squishy0257/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0257.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0257.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0257/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0256",
+      "title": {
+        "ko": "크리스마스 컵케이크",
+        "en": "Christmas Cupcake",
+        "ja": "クリスマスカップケーキ"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0256/",
+        "en": "https://hyeriming.com/en/print/squishy0256/",
+        "ja": "https://hyeriming.com/ja/print/squishy0256/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0256.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0256.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0256/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0255",
+      "title": {
+        "ko": "진저브레드 과자집",
+        "en": "Gingerbread House",
+        "ja": "ジンジャーブレッドハウス"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0255/",
+        "en": "https://hyeriming.com/en/print/squishy0255/",
+        "ja": "https://hyeriming.com/ja/print/squishy0255/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0255.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0255.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0255/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0254",
+      "title": {
+        "ko": "쌍둥이 종 리본 장식",
+        "en": "Twin Bell Bow",
+        "ja": "ふたごベルのリボン飾り"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0254/",
+        "en": "https://hyeriming.com/en/print/squishy0254/",
+        "ja": "https://hyeriming.com/ja/print/squishy0254/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0254.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0254.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0254/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0253",
+      "title": {
+        "ko": "산타 모자 눈사람",
+        "en": "Snowman in Santa Hat",
+        "ja": "サンタ帽の雪だるま"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0253/",
+        "en": "https://hyeriming.com/en/print/squishy0253/",
+        "ja": "https://hyeriming.com/ja/print/squishy0253/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0253.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0253.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0253/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0252",
+      "title": {
+        "ko": "방울 달린 지팡이 사탕",
+        "en": "Candy Cane with Bell",
+        "ja": "鈴付きキャンディケイン"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0252/",
+        "en": "https://hyeriming.com/en/print/squishy0252/",
+        "ja": "https://hyeriming.com/ja/print/squishy0252/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0252.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0252.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0252/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0251",
+      "title": {
+        "ko": "리본 달린 크리스마스 양말",
+        "en": "Christmas Stocking with Bow",
+        "ja": "リボン付きクリスマス靴下"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0251/",
+        "en": "https://hyeriming.com/en/print/squishy0251/",
+        "ja": "https://hyeriming.com/ja/print/squishy0251/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0251.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0251.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0251/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0250",
+      "title": {
+        "ko": "눈꽃 오너먼트 볼",
+        "en": "Snowflake Ornament",
+        "ja": "雪の結晶オーナメント"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0250/",
+        "en": "https://hyeriming.com/en/print/squishy0250/",
+        "ja": "https://hyeriming.com/ja/print/squishy0250/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0250.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0250.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0250/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0249",
+      "title": {
+        "ko": "눈꽃 선물 상자",
+        "en": "Snowflake Gift Box",
+        "ja": "雪の結晶のプレゼント箱"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0249/",
+        "en": "https://hyeriming.com/en/print/squishy0249/",
+        "ja": "https://hyeriming.com/ja/print/squishy0249/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0249.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0249.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0249/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0248",
+      "title": {
+        "ko": "산타 모자 진저브레드맨",
+        "en": "Gingerbread Man in Santa Hat",
+        "ja": "サンタ帽のジンジャーブレッドマン"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0248/",
+        "en": "https://hyeriming.com/en/print/squishy0248/",
+        "ja": "https://hyeriming.com/ja/print/squishy0248/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0248.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0248.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0248/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0247",
+      "title": {
+        "ko": "눈사람 스노우볼",
+        "en": "Snowman Snow Globe",
+        "ja": "雪だるまのスノードーム"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0247/",
+        "en": "https://hyeriming.com/en/print/squishy0247/",
+        "ja": "https://hyeriming.com/ja/print/squishy0247/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "food",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0247.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0247.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0247/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "h-squishy0246",
+      "title": {
+        "ko": "눈 덮인 크리스마스 트리",
+        "en": "Snowy Christmas Tree",
+        "ja": "雪の積もったクリスマスツリー"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishy0246/",
+        "en": "https://hyeriming.com/en/print/squishy0246/",
+        "ja": "https://hyeriming.com/ja/print/squishy0246/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "seasonal",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0246.webp",
+      "firstSeenAt": "2026-12-15",
+      "detailCheckedAt": "2026-12-15T00:35:29.167506+00:00",
+      "printable": {
+        "format": "JPG",
+        "paper": "A4",
+        "files": [
+          "https://hyeriming.com/downloads/squishy/squishy0246.jpg"
+        ],
+        "sourceUrl": "https://hyeriming.com/ko/print/squishy0246/",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
       "id": "h-squishy0244",
       "title": {
         "ko": "눈알 젤리 종이스퀴시",
@@ -27719,7 +28559,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27751,7 +28591,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27783,7 +28623,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27815,7 +28655,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27847,7 +28687,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27879,7 +28719,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -27911,7 +28751,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -27943,7 +28783,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -27975,7 +28815,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28007,7 +28847,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28039,7 +28879,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28071,7 +28911,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28103,7 +28943,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28135,7 +28975,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28167,7 +29007,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28199,7 +29039,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28231,7 +29071,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28263,7 +29103,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28295,7 +29135,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28327,7 +29167,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28359,7 +29199,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28391,7 +29231,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28423,7 +29263,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28455,7 +29295,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28487,7 +29327,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28519,7 +29359,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28551,7 +29391,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28583,7 +29423,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28615,7 +29455,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28647,7 +29487,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28679,7 +29519,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28711,7 +29551,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28743,7 +29583,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28775,7 +29615,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28807,7 +29647,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28839,7 +29679,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28871,7 +29711,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -28903,7 +29743,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -28935,7 +29775,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28967,7 +29807,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -28999,7 +29839,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29031,7 +29871,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29063,7 +29903,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29095,7 +29935,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29127,7 +29967,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29159,7 +29999,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29191,7 +30031,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29223,7 +30063,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29255,7 +30095,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -29287,7 +30127,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -29319,7 +30159,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29351,7 +30191,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29383,7 +30223,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29415,7 +30255,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -29447,7 +30287,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29479,7 +30319,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29511,7 +30351,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29543,7 +30383,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29575,7 +30415,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29607,7 +30447,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -29639,7 +30479,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29671,7 +30511,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29703,7 +30543,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29735,7 +30575,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "seasonal",
       "difficulty": "unknown",
@@ -29767,7 +30607,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29799,7 +30639,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29831,7 +30671,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29863,7 +30703,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29895,7 +30735,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29927,7 +30767,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29959,7 +30799,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -29991,7 +30831,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30023,7 +30863,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30055,7 +30895,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30087,7 +30927,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30119,7 +30959,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30151,7 +30991,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30183,7 +31023,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30215,7 +31055,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30247,7 +31087,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30279,7 +31119,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30311,7 +31151,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30343,7 +31183,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30375,7 +31215,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30407,7 +31247,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30439,7 +31279,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30471,7 +31311,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30503,7 +31343,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30535,7 +31375,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30567,7 +31407,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -30599,7 +31439,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30631,7 +31471,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30663,7 +31503,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30695,7 +31535,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30727,7 +31567,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30759,7 +31599,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30791,7 +31631,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30823,7 +31663,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30855,7 +31695,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30887,7 +31727,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30919,7 +31759,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -30951,7 +31791,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -30983,7 +31823,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31015,7 +31855,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31047,7 +31887,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31079,7 +31919,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31111,7 +31951,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31143,7 +31983,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31175,7 +32015,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -31207,7 +32047,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -31239,7 +32079,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31271,7 +32111,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31303,7 +32143,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31335,7 +32175,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31367,7 +32207,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31399,7 +32239,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31431,7 +32271,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31463,7 +32303,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31495,7 +32335,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31527,7 +32367,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31559,7 +32399,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31591,7 +32431,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31623,7 +32463,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31655,7 +32495,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31687,7 +32527,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31719,7 +32559,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31751,7 +32591,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31783,7 +32623,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31815,7 +32655,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31847,7 +32687,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31879,7 +32719,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31911,7 +32751,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31943,7 +32783,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -31975,7 +32815,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32007,7 +32847,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32039,7 +32879,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32071,7 +32911,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32103,7 +32943,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32135,7 +32975,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32167,7 +33007,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32199,7 +33039,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32231,7 +33071,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32263,7 +33103,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32295,7 +33135,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32327,7 +33167,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32359,7 +33199,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32391,7 +33231,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32423,7 +33263,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32455,7 +33295,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32487,7 +33327,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32519,7 +33359,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32551,7 +33391,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32583,7 +33423,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32615,7 +33455,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32647,7 +33487,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32679,7 +33519,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32711,7 +33551,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32743,7 +33583,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32775,7 +33615,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32807,7 +33647,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32839,7 +33679,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32871,7 +33711,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32903,7 +33743,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32935,7 +33775,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -32967,7 +33807,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -32999,7 +33839,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33031,7 +33871,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -33063,7 +33903,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33095,7 +33935,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33127,7 +33967,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33159,7 +33999,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33191,7 +34031,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33223,7 +34063,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33255,7 +34095,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33287,7 +34127,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33319,7 +34159,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33351,7 +34191,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33383,7 +34223,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33415,7 +34255,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33447,7 +34287,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33479,7 +34319,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -33511,7 +34351,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -33543,7 +34383,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -33575,7 +34415,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "animals",
       "difficulty": "unknown",
@@ -33607,7 +34447,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33639,7 +34479,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33671,7 +34511,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33703,7 +34543,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33735,7 +34575,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33767,7 +34607,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33799,7 +34639,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33831,7 +34671,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33863,7 +34703,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33895,7 +34735,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33927,7 +34767,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33959,7 +34799,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -33991,7 +34831,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34023,7 +34863,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34055,7 +34895,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34087,7 +34927,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34119,7 +34959,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34151,7 +34991,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34183,7 +35023,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34215,7 +35055,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34247,7 +35087,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34279,7 +35119,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34297,6 +35137,28 @@
       "detailCheckedAt": "2026-11-20T17:54:06.023719+00:00"
     },
     {
+      "id": "h-squishySet0027",
+      "title": {
+        "ko": "크리스마스 종이스퀴시 세트",
+        "en": "Christmas Paper Squishy Set",
+        "ja": "クリスマス紙スクイーズセット"
+      },
+      "urls": {
+        "ko": "https://hyeriming.com/ko/print/squishySet0027/",
+        "en": "https://hyeriming.com/en/print/squishySet0027/",
+        "ja": "https://hyeriming.com/ja/print/squishySet0027/"
+      },
+      "creator": "Hyeriming",
+      "kind": "external",
+      "access": "free",
+      "checkedAt": "2026-12-15",
+      "rights": "source-only",
+      "category": "play",
+      "difficulty": "unknown",
+      "thumbnail": "https://hyeriming.com/thumbs/squishy/squishy0246.webp",
+      "firstSeenAt": "2026-12-15"
+    },
+    {
       "id": "h-squishySet0026",
       "title": {
         "ko": "할로윈 간식 종이스퀴시 세트",
@@ -34311,7 +35173,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34349,7 +35211,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34386,7 +35248,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34425,7 +35287,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34463,7 +35325,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34506,7 +35368,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34546,7 +35408,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34585,7 +35447,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34621,7 +35483,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34670,7 +35532,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34707,7 +35569,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34743,7 +35605,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34778,7 +35640,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34815,7 +35677,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34851,7 +35713,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34887,7 +35749,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34921,7 +35783,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "food",
       "difficulty": "unknown",
@@ -34960,7 +35822,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -34995,7 +35857,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
@@ -35031,7 +35893,7 @@
       "creator": "Hyeriming",
       "kind": "external",
       "access": "free",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-15",
       "rights": "source-only",
       "category": "play",
       "difficulty": "unknown",
