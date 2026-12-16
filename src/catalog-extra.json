@@ -1374,8 +1374,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fou3Qk%2FbtssaRXtfSP%2FAAAAAAAAAAAAAAAAAAAAACYvIHwEHaSPGRS_gWS2R8EaQYssmgYs1n3o28xXmHQJ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DMidrHEuHYVd8wC3HGbkgJ1u4Yog%253D",
-    "checkedAt": "2026-11-11",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fou3Qk%2FbtssaRXtfSP%2FAAAAAAAAAAAAAAAAAAAAACYvIHwEHaSPGRS_gWS2R8EaQYssmgYs1n3o28xXmHQJ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DVnOUOq9dULobN%252Bw4etMI9xxW0Pc%253D",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": "Sat, 26 Aug 2023 16:06:34 +0900",
     "tags": [
@@ -1385,18 +1385,18 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-feed-and-article-v1",
       "checkedAt": "2026-10-23T05:54:08.200603+00:00",
       "sourceUrl": "https://sunny-utube.tistory.com/3",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-cd128099cfab4611",
@@ -2282,7 +2282,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/plain-sausage-paper-squishy/plain-sausage-paper-squishy-cover.png?v=20261001-sq22-r3",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -2292,19 +2292,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:31:47.097022+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/plain-sausage-paper-squishy/",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-b0c1f4356806729b",
@@ -4466,7 +4466,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-elephant-paper-squishy/kawaii-elephant-paper-squishy-cover.png?v=20260914-sq22-2",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -4476,19 +4476,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:48:48.808165+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-elephant-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-fc6c108be87d36bd",
@@ -6440,7 +6440,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://dorandoan.com/worksheets/squishy-59-640058/opengraph-image",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -6450,19 +6450,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-10-23T14:50:41.412048+00:00",
       "sourceUrl": "https://dorandoan.com/worksheets/squishy-59-640058",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-2d5521bd846c12dc",
@@ -6650,7 +6650,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-laptop-paper-squishy/mini-laptop-paper-squishy-cover.png?v=20260906-sq22-2",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -6660,19 +6660,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:50:41.412048+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/mini-laptop-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-9ca1de1084cf3013",
@@ -7532,7 +7532,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-whole-watermelon-paper-squishy/kawaii-whole-watermelon-paper-squishy-20261031-batch3-r6-cover.png?v=20261031-batch3-r6",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -7542,19 +7542,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:51:19.479128+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-whole-watermelon-paper-squishy",
-      "lastRecheckAt": "2026-11-11T17:17:26.903912+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T17:17:26.903912+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-d3760441a923ee5e",
@@ -8036,7 +8036,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/pink-dumpling-paper-squishy/pink-dumpling-paper-squishy-20261007-r1-cover.png?v=20261007-r1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -8046,19 +8046,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:51:55.719906+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/pink-dumpling-paper-squishy",
-      "lastRecheckAt": "2026-11-11T17:17:26.903912+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T17:17:26.903912+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-77b98f51d4d3daac",
@@ -8078,7 +8078,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/pistachio-chocolate-bar-paper-squishy/pistachio-chocolate-bar-paper-squishy-cover.png?v=20260801-1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -8088,19 +8088,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:51:55.719906+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/pistachio-chocolate-bar-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-a1cfe06f3f2d361e",
@@ -8414,7 +8414,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/floppy-ear-bunny-paper-squishy/floppy-ear-bunny-paper-squishy-cover.png?v=20260803-1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -8424,19 +8424,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:52:30.683390+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/floppy-ear-bunny-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-37d266084ed62aca",
@@ -9254,7 +9254,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/chocolate-sandwich-cookie-paper-squishy/chocolate-sandwich-cookie-paper-squishy-20261107-batch7-r1-cover.png?v=20261107-batch7-r1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -9264,19 +9264,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:53:05.467607+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/chocolate-sandwich-cookie-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-f3d60a62523935eb",
@@ -9968,7 +9968,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/taco-paper-squishy/taco-paper-squishy-cover.png?v=20260712-1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -9978,19 +9978,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:53:40.056708+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/taco-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-bdc44e5ecc857023",
@@ -10892,7 +10892,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-heart/mini-heart-paper-squishy-cover.png",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -10902,19 +10902,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:55:14.316847+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/mini-heart",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-548f85fae1ef7e71",
@@ -11690,7 +11690,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-book-paper-squishy/mini-book-paper-squishy-cover.png?v=20260711-1",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -11700,19 +11700,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:55:14.316847+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/mini-book-paper-squishy",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-5d334edff7a53f5b",
@@ -11900,7 +11900,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/rainbow-butter-bar/rainbow-butter-bar-20261019-butter-v5-cover.png?v=20261019-butter-v5",
-    "checkedAt": "2026-11-11",
+    "checkedAt": "2026-12-16",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -11910,19 +11910,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-11",
+      "checkedAt": "2026-12-16",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-11"
+      "lastConfirmedAt": "2026-12-16"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:55:14.316847+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/rainbow-butter-bar",
-      "lastRecheckAt": "2026-11-11T01:18:54.539233+00:00",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-11T01:18:54.539233+00:00"
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-5a0ede64eac79806",
@@ -27528,8 +27528,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-67-640066"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-67-640066",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-d01f96cfc60cfdff",
@@ -27567,8 +27570,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-68-640067"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-68-640067",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-9dd695ddd8389755",
@@ -27606,8 +27612,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-69-640068"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-69-640068",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-da164567c510d5f1",
@@ -27645,8 +27654,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-70-640069"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-70-640069",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-12850f918072f328",
@@ -27684,8 +27696,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-71-640070"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-71-640070",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-d49ba7cd6a540ea3",
@@ -27723,8 +27738,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-72-640071"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-72-640071",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-88c37bcb5b4842ee",
@@ -27762,8 +27780,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-73-640072"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-73-640072",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-cfad30a71bd759b8",
@@ -27801,8 +27822,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-74-640073"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-74-640073",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-2f9d17961f8c15f3",
@@ -27840,8 +27864,11 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-75-640074"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-75-640074",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   },
   {
     "id": "feed-138fea23f1473045",
@@ -27879,7 +27906,10 @@
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-12-16T09:34:28.189210+00:00",
-      "sourceUrl": "https://dorandoan.com/worksheets/squishy-76-640075"
-    }
+      "sourceUrl": "https://dorandoan.com/worksheets/squishy-76-640075",
+      "lastRecheckAt": "2026-12-16T19:31:17.513439+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-16T19:31:17.513439+00:00"
   }
 ]
