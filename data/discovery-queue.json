@@ -357,7 +357,7 @@
     "reviewedAt": "2026-10-24",
     "status": "published",
     "reviewNote": "Verified the creator’s pattern-download post for a tteokbokki-shop squishy book; linked to 17.73 MB ZIP and tutorial. Commercial use/modification prohibited; creator attribution requested. Download not opened or copied.",
-    "lastSeenAt": "2026-12-16T04:27:38.455459+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
     "title": "말랑말랑 쫀득쫀득! '모보 떡볶이가게' #스퀴시북DIY 신나는 역할놀이!",
     "lastReviewAttempt": "2026-10-24T23:26:50.396621+00:00",
     "creator": "모롱보롱 · morongborong"
@@ -7184,7 +7184,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7198,7 +7198,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7212,7 +7212,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-15T16:30:31.498079+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7304,8 +7304,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:41 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-16T04:27:38.455459+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7317,8 +7317,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:17 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-16T04:27:38.455459+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7372,8 +7372,8 @@
     "status": "pending_review",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-16T04:27:38.455459+00:00",
-    "lastReviewAttempt": "2026-12-16T04:28:22.281693+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Pattern heading missing"
   },
   {
@@ -7444,6 +7444,146 @@
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
     "lastSeenAt": "2026-12-15T00:37:41.727972+00:00",
     "lastReviewAttempt": "2026-12-15T00:38:25.692472+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "1bbaad9ff12cd615",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "딸기 도넛 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-67-640066",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "d01f96cfc60cfdff",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "아기 판다 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-68-640067",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "9dd695ddd8389755",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "버터 식빵 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-69-640068",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "da164567c510d5f1",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "줄무늬 수박 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-70-640069",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "12850f918072f328",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "꿀단지 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-71-640070",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "d49ba7cd6a540ea3",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "아기 햄스터 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-72-640071",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "88c37bcb5b4842ee",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "초코 푸딩 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-73-640072",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "cfad30a71bd759b8",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "꽃무늬 찻잔 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-74-640073",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "2f9d17961f8c15f3",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "무지개 구름 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-75-640074",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "138fea23f1473045",
+    "sourceId": "doran",
+    "creator": "도란도안 · Doran Doan",
+    "title": "새해 복주머니 종이 스퀴시 도안 활동지 미리보기 DIY",
+    "url": "https://dorandoan.com/worksheets/squishy-76-640075",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://dorandoan.com/category/squishy",
+    "firstSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastSeenAt": "2026-12-16T09:33:45.632855+00:00",
+    "lastReviewAttempt": "2026-12-16T09:34:28.189210+00:00",
     "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   }
 ]
