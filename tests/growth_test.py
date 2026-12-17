@@ -38,6 +38,9 @@ class FreshnessTest(unittest.TestCase):
   self.assertTrue(problems(state,checks,now+timedelta(days=4)))
   self.assertTrue(problems({**state,'primaryStatus':'unverified'},checks,now))
   self.assertTrue(problems(state,[],now))
+  optional=[{'sourceId':'blocked','status':'unverified','checkedAt':stamp,'optional':True}]
+  self.assertEqual(problems(state,checks+optional,now),[])
+  self.assertTrue(problems(state,checks+[{'sourceId':'blocked','status':'unverified','checkedAt':stamp}],now))
 if __name__=='__main__':unittest.main()
 
 class RecheckTest(unittest.TestCase):

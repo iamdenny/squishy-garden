@@ -7,7 +7,7 @@ export function validateCatalog(value){
  if(value.health!==undefined){
   const h=value.health;
   if(!h||!['reachable','unverified'].includes(h.primaryStatus)||typeof h.lastAttempt!=='string'||Number.isNaN(Date.parse(h.lastAttempt))||!Array.isArray(h.discovery)||h.discovery.length>100||!Number.isInteger(h.pendingReview)||h.pendingReview<0)throw new Error('Catalog health is invalid');
-  for(const source of h.discovery)if(!source||typeof source.sourceId!=='string'||source.sourceId.length>100||!['reachable','unverified'].includes(source.status)||typeof source.checkedAt!=='string'||Number.isNaN(Date.parse(source.checkedAt)))throw new Error('Source health is invalid');
+  for(const source of h.discovery)if(!source||typeof source.sourceId!=='string'||source.sourceId.length>100||!['reachable','unverified'].includes(source.status)||typeof source.checkedAt!=='string'||Number.isNaN(Date.parse(source.checkedAt))||(source.optional!==undefined&&typeof source.optional!=='boolean'))throw new Error('Source health is invalid');
  }
  const ids=new Set();
  for(const item of value.items){

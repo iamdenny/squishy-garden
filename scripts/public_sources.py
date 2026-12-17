@@ -3,10 +3,13 @@ import hashlib,re
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
 
+# squishyidea returned HTTP 402 for every path on 2026-12-17; it stays checked
+# and visible on the status page, but as an optional source it must not block
+# catalog deployment or mask failures of the required sources.
 SOURCES=[
  {'id':'doran','creator':'도란도안 · Doran Doan','feed':'https://dorandoan.com/category/squishy','adapter':'listing','path':r'/worksheets/squishy-[a-z0-9-]+','language':'ko','autoPublish':True},
  {'id':'squishyguide','creator':'SquishyGuide','feed':'https://www.squishyguide.com/en/download-pack/','adapter':'listing','path':r'/en/templates/[a-z0-9-]+/?','language':'en','autoPublish':True},
- {'id':'squishyidea','creator':'SQUISHY IDEA','feed':'https://squishyidea.com/templates','adapter':'listing','path':r'/templates/[a-z0-9-]*squishy[a-z0-9-]*','language':'en','autoPublish':True,'accessRequirement':'email','exclude':['/templates/free-paper-squishy-template']},
+ {'id':'squishyidea','creator':'SQUISHY IDEA','feed':'https://squishyidea.com/templates','adapter':'listing','path':r'/templates/[a-z0-9-]*squishy[a-z0-9-]*','language':'en','autoPublish':True,'accessRequirement':'email','optional':True,'exclude':['/templates/free-paper-squishy-template']},
 ]
 class Page(HTMLParser):
  def __init__(self):

@@ -16,6 +16,7 @@ def problems(state,discovery,now=None):
  for source in discovery:
   try:age=(now-datetime.fromisoformat(source['checkedAt'].replace('Z','+00:00'))).total_seconds()
   except (KeyError,ValueError,TypeError):age=float('inf')
+  if source.get('optional'):continue
   if source.get('status')!='reachable' or age>72*3600:issues.append('Discovery requires attention: '+source['sourceId'])
  return issues
 

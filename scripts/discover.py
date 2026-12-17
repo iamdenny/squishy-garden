@@ -58,9 +58,13 @@ def refresh(old,published,fetch=allowed_get):
     if url in known:continue
     if url not in rows:rows[url]={**row,'firstSeenAt':now}
     rows[url]['lastSeenAt']=now
-   checks.append({'sourceId':source['id'],'status':'reachable','checkedAt':now,'matchingItems':len(candidates)})
+   check={'sourceId':source['id'],'status':'reachable','checkedAt':now,'matchingItems':len(candidates)}
+   if source.get('optional'):check['optional']=True
+   checks.append(check)
   except Exception as error:
-   checks.append({'sourceId':source['id'],'status':'unverified','checkedAt':now,'reason':type(error).__name__})
+   check={'sourceId':source['id'],'status':'unverified','checkedAt':now,'reason':type(error).__name__}
+   if source.get('optional'):check['optional']=True
+   checks.append(check)
    print('::warning::Discovery failed for '+source['id']+'; preserving previous review queue.',flush=True)
  for url,row in rows.items():
   if url in known:row['status']='published'

@@ -57,6 +57,7 @@
     "sourceId": "squishyidea",
     "status": "unverified",
     "checkedAt": "2026-12-16T19:33:26.436436+00:00",
-    "reason": "HTTPError"
+    "reason": "HTTPError",
+    "optional": true
   }
 ]
