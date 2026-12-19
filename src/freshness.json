@@ -1,172 +1,172 @@
 {
-  "lastSuccessfulCheck": "2026-12-19T15:04:13.721094+00:00",
+  "lastSuccessfulCheck": "2026-12-19T23:55:36.484931+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "feed-198ac6d2e59ee5f0",
+      "id": "feed-0171143ccc5feca0",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-5119f1d58611ec52",
+      "id": "feed-15ffa834a7703d5b",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-5341f85000f8458c",
+      "id": "feed-26050141196a9885",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-56fd8898c0308a85",
+      "id": "feed-4897d941920b2d9b",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-598888197f7fc45c",
+      "id": "feed-78b89a8000251778",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-695180ba8c12bb6e",
+      "id": "feed-9b494ec726bc511b",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-6fd5f20e17dd281e",
+      "id": "feed-9fe26cce4e77a9a9",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-7bf8ec4db753b47f",
+      "id": "feed-ab56e0f728eafcd6",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-7e44010ef73cd701",
+      "id": "feed-b33f6661797fb101",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-84bb0786d1029a7f",
+      "id": "feed-d169344ce6ba8bf9",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-86512c144da5cf02",
+      "id": "feed-de781ac3a81c71ad",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-9afefc6530508763",
+      "id": "feed-ba345275c053ec71",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a2f30b18fdce1144",
+      "id": "feed-bb0967b9b30f30b3",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-c5260882c252805e",
+      "id": "feed-bdc44e5ecc857023",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-c5cb6cea1ef37985",
+      "id": "feed-be7161680cecef96",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-caa78f6234e507fa",
+      "id": "feed-bfe318dc08224903",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-cab258b7dcfe4eee",
+      "id": "feed-c0f6de6bf0ebd8b8",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-df57f0aef4996f66",
+      "id": "feed-c13971fe45f993a2",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-e7c85786b69afac0",
+      "id": "feed-c33f29b3c2f93249",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-b0c1f4356806729b",
+      "id": "feed-c74a1d8f368d2330",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-b4387b8c7c8b9b5a",
+      "id": "feed-c78cb29e0c6d8cde",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-b615a1f858a78e6c",
+      "id": "feed-c8aebe86858af57a",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-b6cc3c069b6b2cec",
+      "id": "feed-c9f589bbd872c51f",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-b86d7ea0c2ba1bb5",
+      "id": "feed-ca0c816dd0ffbb49",
       "status": "reachable",
       "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
@@ -175,7 +175,7 @@
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-19T15:04:13.721094+00:00",
+  "lastAttempt": "2026-12-19T23:55:36.484931+00:00",
   "primaryStatus": "reachable",
   "partialFailure": false
 }
