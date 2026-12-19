@@ -1,181 +1,181 @@
 {
-  "lastSuccessfulCheck": "2026-12-18T00:47:59.826207+00:00",
+  "lastSuccessfulCheck": "2026-12-19T15:04:13.721094+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "feed-9e90476b9f8ee364",
+      "id": "feed-198ac6d2e59ee5f0",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-9f1f0d4d517b92b5",
+      "id": "feed-5119f1d58611ec52",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-9f6ced93fb2ac5db",
+      "id": "feed-5341f85000f8458c",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a089898a7d90af9b",
+      "id": "feed-56fd8898c0308a85",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a1bf295ccd416fb8",
+      "id": "feed-598888197f7fc45c",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a1cfe06f3f2d361e",
+      "id": "feed-695180ba8c12bb6e",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a1e5e7054a05a28a",
+      "id": "feed-6fd5f20e17dd281e",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a229fa0cfcf8f7e8",
+      "id": "feed-7bf8ec4db753b47f",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a23713509eeca5aa",
+      "id": "feed-7e44010ef73cd701",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a2b41d240aa3a1a1",
+      "id": "feed-84bb0786d1029a7f",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a2d980dabce59be6",
+      "id": "feed-86512c144da5cf02",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a41c9d2a3ec585cb",
+      "id": "feed-9afefc6530508763",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a6db8031ed060ec8",
+      "id": "feed-a2f30b18fdce1144",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a8f41f5fb82a7747",
+      "id": "feed-c5260882c252805e",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a9071bac7d6cadce",
+      "id": "feed-c5cb6cea1ef37985",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-a9086676440ff187",
+      "id": "feed-caa78f6234e507fa",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-aa5841251ffcc2c3",
+      "id": "feed-cab258b7dcfe4eee",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-ab2c790403059b3c",
+      "id": "feed-df57f0aef4996f66",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-ab999fd7f8378e65",
+      "id": "feed-e7c85786b69afac0",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-ac28740b5ed87bb0",
+      "id": "feed-b0c1f4356806729b",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-ac715689905c5255",
+      "id": "feed-b4387b8c7c8b9b5a",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-acc3dca3322a6230",
+      "id": "feed-b615a1f858a78e6c",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-add1f5e0e1011a86",
+      "id": "feed-b6cc3c069b6b2cec",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     {
-      "id": "feed-afc3000534c9c93c",
+      "id": "feed-b86d7ea0c2ba1bb5",
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     }
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-18T00:47:59.826207+00:00",
+  "lastAttempt": "2026-12-19T15:04:13.721094+00:00",
   "primaryStatus": "reachable",
   "partialFailure": false
 }

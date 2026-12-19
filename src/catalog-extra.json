@@ -1470,7 +1470,7 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": "Wed, 21 Oct 2026 15:04:05 +0900",
     "tags": [
@@ -1489,15 +1489,15 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-12"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-feed-and-article-v1",
       "checkedAt": "2026-10-23T05:54:08.200603+00:00",
       "sourceUrl": "https://chohwa.tistory.com/418",
-      "lastRecheckAt": "2026-11-12T17:39:19.603123+00:00",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
       "latestStatus": "verified",
       "editorialReview": {
         "method": "manual-browser-review",
@@ -1505,8 +1505,8 @@
         "note": "A distinct printable template image was confirmed on the original article. The creator limits use to personal hobby/craft and prohibits commercial use, resale of modified works, and unauthorized redistribution. No image or file was copied; preview omitted and printing remains on the source page."
       }
     },
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FTfDLg%2FdJMcaaAwJrl%2FAAAAAAAAAAAAAAAAAAAAANGX2WkSm3-gjKpq8zx2HkTcOGhJs-wilUNASd-apiqN%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DVS5XsZetSrglgX1zxkUr0IKH070%253D",
-    "lastCheckAttempt": "2026-11-12T17:39:19.603123+00:00"
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FTfDLg%2FdJMcaaAwJrl%2FAAAAAAAAAAAAAAAAAAAAANGX2WkSm3-gjKpq8zx2HkTcOGhJs-wilUNASd-apiqN%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DOdDLEZT%252Bnp6eatYtQtTL8I2BYWY%253D",
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-53758ac9f7a0e525",
@@ -2324,7 +2324,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://dorandoan.com/worksheets/squishy-02-640001/opengraph-image",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -2334,19 +2334,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-12"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-10-23T14:31:47.097022+00:00",
       "sourceUrl": "https://dorandoan.com/worksheets/squishy-02-640001",
-      "lastRecheckAt": "2026-11-12T17:39:19.603123+00:00",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-12T17:39:19.603123+00:00"
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-16a83004f625210f",
@@ -2408,7 +2408,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://dorandoan.com/worksheets/squishy-03-640002/opengraph-image",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -2418,19 +2418,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-12"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "doran",
       "checkedAt": "2026-10-23T14:31:47.097022+00:00",
       "sourceUrl": "https://dorandoan.com/worksheets/squishy-03-640002",
-      "lastRecheckAt": "2026-11-12T17:39:19.603123+00:00",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-12T17:39:19.603123+00:00"
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-524455db40ae9bb4",
@@ -7868,7 +7868,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/kawaii-lemonade-cup-paper-squishy/kawaii-lemonade-cup-paper-squishy-20261107-batch6-r1-cover.png?v=20261107-batch6-r1",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -7878,19 +7878,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-12"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:51:55.719906+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/kawaii-lemonade-cup-paper-squishy",
-      "lastRecheckAt": "2026-11-12T17:39:19.603123+00:00",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-12T17:39:19.603123+00:00"
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-b86d7ea0c2ba1bb5",
@@ -7910,7 +7910,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/jelly-cube-paper-squishy/jelly-cube-paper-squishy-cover.png?v=20260726-2",
-    "checkedAt": "2026-11-12",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-10-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -7920,19 +7920,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-12",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-12"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-10-23T14:51:55.719906+00:00",
       "sourceUrl": "https://www.squishyguide.com/en/templates/jelly-cube-paper-squishy",
-      "lastRecheckAt": "2026-11-12T17:39:19.603123+00:00",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
       "latestStatus": "verified"
     },
-    "lastCheckAttempt": "2026-11-12T17:39:19.603123+00:00"
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-9aa9214867589d02",
@@ -27930,7 +27930,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/pink-purple-swap-screen-handheld-paper-squishy/pink-purple-swap-screen-handheld-paper-squishy-20261218-play-shop-gem-r2-cover.webp?v=20261218-play-shop-gem-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -27940,16 +27940,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/pink-purple-swap-screen-handheld-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/pink-purple-swap-screen-handheld-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-84bb0786d1029a7f",
@@ -27969,7 +27972,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-convenience-store-paper-squishy-book/mini-convenience-store-paper-squishy-book-20261218-play-shop-gem-r2-cover.webp?v=20261218-play-shop-gem-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -27979,16 +27982,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/mini-convenience-store-paper-squishy-book"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/mini-convenience-store-paper-squishy-book",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-cab258b7dcfe4eee",
@@ -28008,7 +28014,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/pink-purple-glitter-mini-dumpling-paper-squishies/pink-purple-glitter-mini-dumpling-paper-squishies-20261218-play-shop-gem-r2-cover.webp?v=20261218-play-shop-gem-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28018,16 +28024,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/pink-purple-glitter-mini-dumpling-paper-squishies"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/pink-purple-glitter-mini-dumpling-paper-squishies",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-c5260882c252805e",
@@ -28047,7 +28056,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/butter-jam-toast-breakfast-paper-squishy/butter-jam-toast-breakfast-paper-squishy-20261218-breakfast-candy-wrappers-r2-cover.webp?v=20261218-breakfast-candy-wrappers-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28057,16 +28066,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/butter-jam-toast-breakfast-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/butter-jam-toast-breakfast-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-198ac6d2e59ee5f0",
@@ -28086,7 +28098,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/window-candy-bag-gummy-paper-squishy/window-candy-bag-gummy-paper-squishy-20261218-breakfast-candy-wrappers-r2-cover.webp?v=20261218-breakfast-candy-wrappers-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28096,16 +28108,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/window-candy-bag-gummy-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/window-candy-bag-gummy-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-598888197f7fc45c",
@@ -28125,7 +28140,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/strawberry-milk-paper-squishy-book/strawberry-milk-paper-squishy-book-20261218-story-stack-pad-r2-cover.webp?v=20261218-story-stack-pad-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28135,16 +28150,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/strawberry-milk-paper-squishy-book"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/strawberry-milk-paper-squishy-book",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-e7c85786b69afac0",
@@ -28164,7 +28182,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/build-your-own-burger-paper-squishy/build-your-own-burger-paper-squishy-20261218-story-stack-pad-r2-cover.webp?v=20261218-story-stack-pad-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28174,16 +28192,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/build-your-own-burger-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/build-your-own-burger-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-9afefc6530508763",
@@ -28203,7 +28224,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/cream-pink-tablet-paper-squishy/cream-pink-tablet-paper-squishy-20261218-story-stack-pad-r2-cover.webp?v=20261218-story-stack-pad-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28213,16 +28234,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/cream-pink-tablet-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/cream-pink-tablet-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-56fd8898c0308a85",
@@ -28242,7 +28266,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/rainbow-cheese-cube-paper-squishy/rainbow-cheese-cube-paper-squishy-20261218-rainbow-goal-cox-r2-cover.webp?v=20261218-rainbow-goal-cox-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28252,16 +28276,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/rainbow-cheese-cube-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/rainbow-cheese-cube-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-df57f0aef4996f66",
@@ -28281,7 +28308,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/coxinha-paper-squishy/coxinha-paper-squishy-20261218-rainbow-goal-cox-r2-cover.webp?v=20261218-rainbow-goal-cox-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28291,16 +28318,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/coxinha-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/coxinha-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-5341f85000f8458c",
@@ -28320,7 +28350,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/glitter-pink-axolotl-paper-squishy/glitter-pink-axolotl-paper-squishy-20261218-axo-cappy-berry-r2-cover.webp?v=20261218-axo-cappy-berry-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28330,16 +28360,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/glitter-pink-axolotl-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/glitter-pink-axolotl-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-695180ba8c12bb6e",
@@ -28359,7 +28392,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/square-brown-capybara-paper-squishy/square-brown-capybara-paper-squishy-20261218-axo-cappy-berry-r2-cover.webp?v=20261218-axo-cappy-berry-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28369,16 +28402,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/square-brown-capybara-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/square-brown-capybara-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-a2f30b18fdce1144",
@@ -28398,7 +28434,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/wildflower-butter-paper-squishy/wildflower-butter-paper-squishy-20261218-floral-bubble-pearl-r2-cover.webp?v=20261218-floral-bubble-pearl-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28408,16 +28444,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/wildflower-butter-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/wildflower-butter-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-86512c144da5cf02",
@@ -28437,7 +28476,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/yellow-bubble-letter-butter-paper-squishy/yellow-bubble-letter-butter-paper-squishy-20261218-floral-bubble-pearl-r2-cover.webp?v=20261218-floral-bubble-pearl-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28447,16 +28486,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/yellow-bubble-letter-butter-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/yellow-bubble-letter-butter-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-7e44010ef73cd701",
@@ -28476,7 +28518,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/acorn-squirrel-paper-squishy/acorn-squirrel-paper-squishy-20261218-squirrel-mini-noel-r2-cover.webp?v=20261218-squirrel-mini-noel-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28486,16 +28528,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/acorn-squirrel-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/acorn-squirrel-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-caa78f6234e507fa",
@@ -28515,7 +28560,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/four-flavour-mini-butter-colouring-squishies/four-flavour-mini-butter-colouring-squishies-20261218-squirrel-mini-noel-r2-cover.webp?v=20261218-squirrel-mini-noel-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28525,16 +28570,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/four-flavour-mini-butter-colouring-squishies"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/four-flavour-mini-butter-colouring-squishies",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-7bf8ec4db753b47f",
@@ -28554,7 +28602,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/chocolate-brown-christmas-butter-paper-squishy/chocolate-brown-christmas-butter-paper-squishy-20261218-squirrel-mini-noel-r2-cover.webp?v=20261218-squirrel-mini-noel-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28564,16 +28612,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/chocolate-brown-christmas-butter-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/chocolate-brown-christmas-butter-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-6fd5f20e17dd281e",
@@ -28593,7 +28644,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/mini-strawberry-bunny-paper-squishy/mini-strawberry-bunny-paper-squishy-20261218-bunny-coffee-crunch-r2-cover.webp?v=20261218-bunny-coffee-crunch-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28603,16 +28654,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/mini-strawberry-bunny-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/mini-strawberry-bunny-paper-squishy",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
   },
   {
     "id": "feed-5119f1d58611ec52",
@@ -28632,7 +28686,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://assets.squishyguide.com/assets/templates/smiling-coffee-break-paper-squishy-set/smiling-coffee-break-paper-squishy-set-20261218-bunny-coffee-crunch-r2-cover.webp?v=20261218-bunny-coffee-crunch-r2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "firstSeenAt": "2026-12-18",
     "sourcePublishedAt": null,
     "tags": [
@@ -28642,15 +28696,447 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-18"
+      "lastConfirmedAt": "2026-12-19"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-18T00:50:53.356113+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/smiling-coffee-break-paper-squishy-set"
+      "sourceUrl": "https://www.squishyguide.com/en/templates/smiling-coffee-break-paper-squishy-set",
+      "lastRecheckAt": "2026-12-19T15:04:13.721094+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-19T15:04:13.721094+00:00"
+  },
+  {
+    "id": "feed-15ffa834a7703d5b",
+    "title": {
+      "ko": "Orange cheese puffs set Paper Squishy",
+      "en": "Orange cheese puffs set Paper Squishy",
+      "ja": "Orange cheese puffs set Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/orange-cheese-puffs-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/orange-cheese-puffs-paper-squishy/orange-cheese-puffs-paper-squishy-20261218-bunny-coffee-crunch-r2-cover.webp?v=20261218-bunny-coffee-crunch-r2",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/orange-cheese-puffs-paper-squishy"
+    }
+  },
+  {
+    "id": "feed-d169344ce6ba8bf9",
+    "title": {
+      "ko": "크리스마스 눈사람 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "en": "크리스마스 눈사람 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "ja": "크리스마스 눈사람 니도 종이 스퀴시 만들기 무료 도안 공유"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/431"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbLuxjV%2FdJMcacyXckz%2FAAAAAAAAAAAAAAAAAAAAAPtLe0Py7ZJd-y1XVfvZVtgrBQNGPVaVB690dyQS3V1w%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DU%252FQMYJ9bPva%252BX0V0GgpsUx4fclQ%253D",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:32:09 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/431"
+    }
+  },
+  {
+    "id": "feed-78b89a8000251778",
+    "title": {
+      "ko": "Galaxy butter Paper Squishy",
+      "en": "Galaxy butter Paper Squishy",
+      "ja": "Galaxy butter Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/galaxy-butter-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/galaxy-butter-paper-squishy/galaxy-butter-paper-squishy-20261218-butter-cola-r2-cover.webp?v=20261218-butter-cola-r2",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/galaxy-butter-paper-squishy"
+    }
+  },
+  {
+    "id": "feed-26050141196a9885",
+    "title": {
+      "ko": "크리스마스 루돌프 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "en": "크리스마스 루돌프 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "ja": "크리스마스 루돌프 니도 종이 스퀴시 만들기 무료 도안 공유"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/430"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F2GuKj%2FdJMcabzXA8B%2FAAAAAAAAAAAAAAAAAAAAADwS_jLQnf2sRYcCvUzthOiZWdA1uLNgd27n6-dlT3fP%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DdQIF9aT0nJHG%252F5hd5OyB%252F4saslM%253D",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:31:27 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/430"
+    }
+  },
+  {
+    "id": "feed-ab56e0f728eafcd6",
+    "title": {
+      "ko": "Sparkling gold butter Paper Squishy",
+      "en": "Sparkling gold butter Paper Squishy",
+      "ja": "Sparkling gold butter Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/sparkling-gold-butter-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/sparkling-gold-butter-paper-squishy/sparkling-gold-butter-paper-squishy-20261218-butter-cola-r2-cover.webp?v=20261218-butter-cola-r2",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/sparkling-gold-butter-paper-squishy"
+    }
+  },
+  {
+    "id": "feed-0171143ccc5feca0",
+    "title": {
+      "ko": "크리스마스 산타 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "en": "크리스마스 산타 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "ja": "크리스마스 산타 니도 종이 스퀴시 만들기 무료 도안 공유"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/429"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FTbMPJ%2FdJMcacS4H3Z%2FAAAAAAAAAAAAAAAAAAAAABzsPVGOXz6JoVV7TRa78q9fks3vWixOyhIlbJDDXJ8r%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dyjt%252BO8Ywxo%252FM%252BmI7j9QKSz0BQw8%253D",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:30:51 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/429"
+    }
+  },
+  {
+    "id": "feed-9b494ec726bc511b",
+    "title": {
+      "ko": "Red cola can Paper Squishy",
+      "en": "Red cola can Paper Squishy",
+      "ja": "Red cola can Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/red-pop-cola-can-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/red-pop-cola-can-paper-squishy/red-pop-cola-can-paper-squishy-20261218-butter-cola-r2-cover.webp?v=20261218-butter-cola-r2",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/red-pop-cola-can-paper-squishy"
+    }
+  },
+  {
+    "id": "feed-9fe26cce4e77a9a9",
+    "title": {
+      "ko": "크리스마스 진저브레드 쿠키 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "en": "크리스마스 진저브레드 쿠키 니도 종이 스퀴시 만들기 무료 도안 공유",
+      "ja": "크리스마스 진저브레드 쿠키 니도 종이 스퀴시 만들기 무료 도안 공유"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/428"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FblprpP%2FdJMcabfxTZs%2FAAAAAAAAAAAAAAAAAAAAAKafHlHxqMkZdRjJ5YfiojkRtIsDlLBSJFnhLcKfih9Z%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D4sWRXplXv8EdD2RRXLmURSKpXNE%253D",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:30:04 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/428"
+    }
+  },
+  {
+    "id": "feed-4897d941920b2d9b",
+    "title": {
+      "ko": "Leopard print butter squishy Paper Squishy",
+      "en": "Leopard print butter squishy Paper Squishy",
+      "ja": "Leopard print butter squishy Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/leopard-print-butter-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/leopard-print-butter-paper-squishy/leopard-print-butter-paper-squishy-20261218-leopard-mouse-club-r3-cover.webp?v=20261218-leopard-mouse-club-r3",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/leopard-print-butter-paper-squishy"
+    }
+  },
+  {
+    "id": "feed-b33f6661797fb101",
+    "title": {
+      "ko": "크리스마스 버터 홀리데이 에디션 종이 스퀴시 만들기 무료 도안 공유",
+      "en": "크리스마스 버터 홀리데이 에디션 종이 스퀴시 만들기 무료 도안 공유",
+      "ja": "크리스마스 버터 홀리데이 에디션 종이 스퀴시 만들기 무료 도안 공유"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/427"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcGMBpy%2FdJMcahG0gDt%2FAAAAAAAAAAAAAAAAAAAAAPY6EOqSKGJTmD0-7T5oQy9HGFdnDCZ6zVKnYZ__dBrj%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D5lnZYQJ8fH%252FEZlzLAGJSHjF%252B1hA%253D",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:28:06 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/427"
+    }
+  },
+  {
+    "id": "feed-de781ac3a81c71ad",
+    "title": {
+      "ko": "Cream pink wireless mouse squishy Paper Squishy",
+      "en": "Cream pink wireless mouse squishy Paper Squishy",
+      "ja": "Cream pink wireless mouse squishy Paper Squishy"
+    },
+    "titleLanguage": "en",
+    "urls": {
+      "ko": "https://www.squishyguide.com/en/templates/cream-pink-wireless-mouse-paper-squishy"
+    },
+    "creator": "SquishyGuide",
+    "kind": "external",
+    "category": "play",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/cream-pink-wireless-mouse-paper-squishy/cream-pink-wireless-mouse-paper-squishy-20261218-leopard-mouse-club-r3-cover.webp?v=20261218-leopard-mouse-club-r3",
+    "checkedAt": "2026-12-19",
+    "firstSeenAt": "2026-12-19",
+    "sourcePublishedAt": null,
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-19",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-19"
+    },
+    "verification": {
+      "method": "approved-listing-and-file-v1",
+      "sourceId": "squishyguide",
+      "checkedAt": "2026-12-19T15:07:01.663112+00:00",
+      "sourceUrl": "https://www.squishyguide.com/en/templates/cream-pink-wireless-mouse-paper-squishy"
     }
   }
 ]

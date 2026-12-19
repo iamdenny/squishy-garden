@@ -357,7 +357,7 @@
     "reviewedAt": "2026-10-24",
     "status": "published",
     "reviewNote": "Verified the creator’s pattern-download post for a tteokbokki-shop squishy book; linked to 17.73 MB ZIP and tutorial. Commercial use/modification prohibited; creator attribution requested. Download not opened or copied.",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
     "title": "말랑말랑 쫀득쫀득! '모보 떡볶이가게' #스퀴시북DIY 신나는 역할놀이!",
     "lastReviewAttempt": "2026-10-24T23:26:50.396621+00:00",
     "creator": "모롱보롱 · morongborong"
@@ -7184,7 +7184,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-18T00:50:53.356113+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7198,7 +7198,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-18T00:50:53.356113+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7212,7 +7212,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-15T16:30:31.498079+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-18T00:50:53.356113+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7304,8 +7304,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:41 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastReviewAttempt": "2026-12-18T00:50:53.356113+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7317,8 +7317,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:17 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastReviewAttempt": "2026-12-18T00:50:53.356113+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7372,8 +7372,8 @@
     "status": "pending_review",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastReviewAttempt": "2026-12-17T01:52:18.567525+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
     "reviewNote": "Pattern heading missing"
   },
   {
@@ -7859,10 +7859,12 @@
     "title": "Orange cheese puffs set paper squishy printable preview",
     "url": "https://www.squishyguide.com/en/templates/orange-cheese-puffs-paper-squishy",
     "sourcePublishedAt": null,
-    "status": "pending_review",
+    "status": "published",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00"
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   },
   {
     "id": "78b89a8000251778",
@@ -7871,10 +7873,12 @@
     "title": "Galaxy butter paper squishy printable preview",
     "url": "https://www.squishyguide.com/en/templates/galaxy-butter-paper-squishy",
     "sourcePublishedAt": null,
-    "status": "pending_review",
+    "status": "published",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00"
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   },
   {
     "id": "ab56e0f728eafcd6",
@@ -7883,10 +7887,12 @@
     "title": "Sparkling gold butter paper squishy printable preview",
     "url": "https://www.squishyguide.com/en/templates/sparkling-gold-butter-paper-squishy",
     "sourcePublishedAt": null,
-    "status": "pending_review",
+    "status": "published",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00"
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   },
   {
     "id": "9b494ec726bc511b",
@@ -7895,9 +7901,104 @@
     "title": "Red cola can paper squishy printable preview",
     "url": "https://www.squishyguide.com/en/templates/red-pop-cola-can-paper-squishy",
     "sourcePublishedAt": null,
-    "status": "pending_review",
+    "status": "published",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-18T00:50:06.423060+00:00",
-    "lastSeenAt": "2026-12-18T00:50:06.423060+00:00"
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "d169344ce6ba8bf9",
+    "sourceId": "zzoangland",
+    "creator": "쪼앙랜드 · zzoangland",
+    "title": "크리스마스 눈사람 니도 종이 스퀴시 만들기 무료 도안 공유",
+    "url": "https://chohwa.tistory.com/431",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:32:09 +0900",
+    "status": "published",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "26050141196a9885",
+    "sourceId": "zzoangland",
+    "creator": "쪼앙랜드 · zzoangland",
+    "title": "크리스마스 루돌프 니도 종이 스퀴시 만들기 무료 도안 공유",
+    "url": "https://chohwa.tistory.com/430",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:31:27 +0900",
+    "status": "published",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "0171143ccc5feca0",
+    "sourceId": "zzoangland",
+    "creator": "쪼앙랜드 · zzoangland",
+    "title": "크리스마스 산타 니도 종이 스퀴시 만들기 무료 도안 공유",
+    "url": "https://chohwa.tistory.com/429",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:30:51 +0900",
+    "status": "published",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "9fe26cce4e77a9a9",
+    "sourceId": "zzoangland",
+    "creator": "쪼앙랜드 · zzoangland",
+    "title": "크리스마스 진저브레드 쿠키 니도 종이 스퀴시 만들기 무료 도안 공유",
+    "url": "https://chohwa.tistory.com/428",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:30:04 +0900",
+    "status": "published",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "b33f6661797fb101",
+    "sourceId": "zzoangland",
+    "creator": "쪼앙랜드 · zzoangland",
+    "title": "크리스마스 버터 홀리데이 에디션 종이 스퀴시 만들기 무료 도안 공유",
+    "url": "https://chohwa.tistory.com/427",
+    "sourcePublishedAt": "Fri, 18 Dec 2026 22:28:06 +0900",
+    "status": "published",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "4897d941920b2d9b",
+    "sourceId": "squishyguide",
+    "creator": "SquishyGuide",
+    "title": "Leopard print butter squishy printable preview",
+    "url": "https://www.squishyguide.com/en/templates/leopard-print-butter-paper-squishy",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "de781ac3a81c71ad",
+    "sourceId": "squishyguide",
+    "creator": "SquishyGuide",
+    "title": "Cream pink wireless mouse squishy printable preview",
+    "url": "https://www.squishyguide.com/en/templates/cream-pink-wireless-mouse-paper-squishy",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
+    "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
+    "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   }
 ]
