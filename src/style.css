@@ -49,3 +49,6 @@
 .shared-collection-note .text-button{font-size:13px;font-weight:600;color:var(--green)}
 #share-saved{margin-left:8px}
 @media(max-width:760px){.filters{flex-wrap:wrap}#share-saved{margin-left:0}}
+
+/* Large collections (600+ cards): skip off-screen card rendering until scrolled near. */
+.cards .card{content-visibility:auto;contain-intrinsic-size:auto 340px}
