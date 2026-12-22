@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "revision": "02cf0ec0fdb74e66facde3a60f2af90fdf56796ed7a22f45e7f8a093c2e2c36d",
-  "generatedAt": "2026-12-22T02:49:16.664Z",
-  "updatedAt": "2026-12-22T02:44:42.651949+00:00",
+  "revision": "391341e0efb5782c345284222140db652ee117654b4895721f54060ab58759a3",
+  "generatedAt": "2026-12-22T17:02:13.816Z",
+  "updatedAt": "2026-12-22T16:58:51.964583+00:00",
   "health": {
-    "lastAttempt": "2026-12-22T02:44:42.651949+00:00",
+    "lastAttempt": "2026-12-22T16:58:51.964583+00:00",
     "primaryStatus": "reachable",
     "discovery": [
       {
         "sourceId": "gripipi",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 1
       },
       {
         "sourceId": "rosazzing",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 14
       },
       {
         "sourceId": "ryong",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "sunny",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 3
       },
       {
         "sourceId": "zzoangland",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 10
       },
       {
         "sourceId": "morongborong",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 6
       },
       {
         "sourceId": "leesaem",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "doran",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 76
       },
       {
         "sourceId": "squishyguide",
         "status": "reachable",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "matchingItems": 160
       },
       {
         "sourceId": "squishyidea",
         "status": "unverified",
-        "checkedAt": "2026-12-22T02:48:07.399507+00:00",
+        "checkedAt": "2026-12-22T17:01:07.151045+00:00",
         "reason": "HTTPError",
         "optional": true
       }
@@ -292,9 +292,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "book",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FPgoSz%2FbtrLuxTIuIF%2FAAAAAAAAAAAAAAAAAAAAAKbs1dUWCLmjW2AyzfnRd33_MUEXKIvrSJLBFnlBsO3R%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DYX3P%252B0EwnRukH4VtkR5FejdXW5g%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FPgoSz%2FbtrLuxTIuIF%2FAAAAAAAAAAAAAAAAAAAAAKbs1dUWCLmjW2AyzfnRd33_MUEXKIvrSJLBFnlBsO3R%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8k2SdnrlCb%252Fq21appTKC3TEMDxk%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -313,11 +313,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-labubu",
@@ -336,9 +336,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAEasA%2FbtsQoBCPZ6j%2FAAAAAAAAAAAAAAAAAAAAAGIP8bSdINYg4ZeyBohQ3vGrv-8jILWEK409r82tMwev%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DBc%252FHUNb2Jm08Gt3fZqxZXXvLWFM%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAEasA%2FbtsQoBCPZ6j%2FAAAAAAAAAAAAAAAAAAAAAGIP8bSdINYg4ZeyBohQ3vGrv-8jILWEK409r82tMwev%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DyUOjJRgDZmtKswnE9LtbMCoPXxc%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -353,11 +353,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "gripipi-unicorn-wallet",
@@ -415,7 +415,7 @@
       "difficulty": "unknown",
       "access": "paid",
       "rights": "source-only",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "tags": [
         "시나모롤",
         "쿠로미",
@@ -430,15 +430,15 @@
         "シナモロール",
         "クロミ"
       ],
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbgynCZ%2FbtrFCguBdk8%2FAAAAAAAAAAAAAAAAAAAAAIQqr1EjGn2ha5o7sZI9Aa2cyI9pGf3miNKETw9_YWpz%2Fimg.gif%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DoscBZ%252FbjC%252BvmflMCMWCYPAp0PJM%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbgynCZ%2FbtrFCguBdk8%2FAAAAAAAAAAAAAAAAAAAAAIQqr1EjGn2ha5o7sZI9Aa2cyI9pGf3miNKETw9_YWpz%2Fimg.gif%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DLHfwDroXJZkaKZf1CveT3oqHtKk%253D",
       "firstSeenAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "pokemon-bread",
@@ -505,9 +505,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0192.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0192/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0139",
@@ -630,9 +630,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0197.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0197/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0234",
@@ -955,9 +955,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FzslHG%2FdJMcagRXbOE%2FAAAAAAAAAAAAAAAAAAAAAMe68S0M6Mb9IZdCZ_cKKWFvq_AW5bbsCywb0clTmM8d%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DQkNssRseUq4qSjn1m1h6DlijAVs%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FzslHG%2FdJMcagRXbOE%2FAAAAAAAAAAAAAAAAAAAAAMe68S0M6Mb9IZdCZ_cKKWFvq_AW5bbsCywb0clTmM8d%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DpJzS0VjpgahYITq6AQdoiqUpV9E%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -975,11 +975,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-kuromi-purin",
@@ -998,9 +998,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FqEIHo%2FdJMcabwi4Iy%2FAAAAAAAAAAAAAAAAAAAAACYoWuwgxhv2DMdBS68FE8lIvYsX8xtbDt33LU_ioFB6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DuieOOCPWqelvCkPEXjRIpqoRJzA%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FqEIHo%2FdJMcabwi4Iy%2FAAAAAAAAAAAAAAAAAAAAACYoWuwgxhv2DMdBS68FE8lIvYsX8xtbDt33LU_ioFB6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D9S%252FGHMLWAAK0ZTCRtHDS%252FLuRais%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1018,11 +1018,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-14",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-14"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-14T15:53:15.733853+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-kuromi-snack",
@@ -1041,9 +1041,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAtpQu%2FbtsQ6TINBnk%2FAAAAAAAAAAAAAAAAAAAAANkxegOhU5SzSWY3lGfEVfmyXL-1NstA2nzZJOShB8Td%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DKRqbcR7gfdR%252BTSZrpZuEaAvbKkY%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAtpQu%2FbtsQ6TINBnk%2FAAAAAAAAAAAAAAAAAAAAANkxegOhU5SzSWY3lGfEVfmyXL-1NstA2nzZJOShB8Td%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6pHRWIcJFvlAv0rrLTeUidgt9vs%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1061,11 +1061,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-melody-square",
@@ -1084,9 +1084,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbZsNkc%2FbtsQEbiAX6g%2FAAAAAAAAAAAAAAAAAAAAAKXqNOxHm-cTPkIW13JFJWSlmV5qeIcIJqvtvnHBGuSi%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DMh%252BN6odhkAZtnqmIxP5wpLQEbSI%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbZsNkc%2FbtsQEbiAX6g%2FAAAAAAAAAAAAAAAAAAAAAKXqNOxHm-cTPkIW13JFJWSlmV5qeIcIJqvtvnHBGuSi%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dt2cJ23lb4f3TcCsPVX%252FLeTV7TGo%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1104,11 +1104,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "gripipi-haerin-book",
@@ -1207,9 +1207,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbAFAC2%2Fbtsvb5LXXl6%2FAAAAAAAAAAAAAAAAAAAAAAMTtpJiIMoO8QbMAczO205HQeSk1PkmN0WEDw6BIm29%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DbB8YFsDbOBUX5do%252BH%252FEMQo8c7N8%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbAFAC2%2Fbtsvb5LXXl6%2FAAAAAAAAAAAAAAAAAAAAAAMTtpJiIMoO8QbMAczO205HQeSk1PkmN0WEDw6BIm29%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DcwHauyeuHtHGktvpM1zdxNPwGlA%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1224,11 +1224,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "ryong-gummy-wallet",
@@ -1247,9 +1247,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FmSLcF%2Fbtsp1jGOprF%2FAAAAAAAAAAAAAAAAAAAAAM9JA60Gr7vBuaiKEya1OE0Wi4UIzIOLQqxmWFwAXnPq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DF7H%252FCteAhLXopeqp08CsAsWo8%252FU%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FmSLcF%2Fbtsp1jGOprF%2FAAAAAAAAAAAAAAAAAAAAAM9JA60Gr7vBuaiKEya1OE0Wi4UIzIOLQqxmWFwAXnPq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D96UEEHvlWu5F1F85hIUTmfylkNE%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1264,11 +1264,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "ryong-pokemon-taiyaki",
@@ -1287,9 +1287,9 @@
       "access": "unknown",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FRTumG%2FbtrRGw7tU6K%2FAAAAAAAAAAAAAAAAAAAAAF8NFYseIT3w9ciU6btWnTrCezD2m1dR02UjP5PsOZMM%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DXXAtlXX1oeGPrBHrHsofHy0vfis%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FRTumG%2FbtrRGw7tU6K%2FAAAAAAAAAAAAAAAAAAAAAF8NFYseIT3w9ciU6btWnTrCezD2m1dR02UjP5PsOZMM%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8Wm3ZlnkngS%252F4kQBoKYATka4v%252Fk%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1308,11 +1308,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "ryong-pokemon-bread",
@@ -1331,9 +1331,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcFd6Fh%2FbtrD4UAJFNv%2FAAAAAAAAAAAAAAAAAAAAAGuj7Lmqx2jgixJVyPSOwdkM8N2J_0ervmaJna10OIew%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DNUc02qKbsS29lhOBavX45yKiLms%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcFd6Fh%2FbtrD4UAJFNv%2FAAAAAAAAAAAAAAAAAAAAAGuj7Lmqx2jgixJVyPSOwdkM8N2J_0ervmaJna10OIew%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D1dIDV7yYlFEHWOUErCny7GM1Ei8%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1352,11 +1352,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "ryong-poliwag-bread",
@@ -1375,9 +1375,9 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fl6FXZ%2FbtrD2Hu8bl1%2FAAAAAAAAAAAAAAAAAAAAALIBhidgWPN2qeCZbgjmzEoKRynJ1KgWDcB-1DnDQ2Pi%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DfhOtu4OkiDR8Uz0czG4y2xVcO4s%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fl6FXZ%2FbtrD2Hu8bl1%2FAAAAAAAAAAAAAAAAAAAAALIBhidgWPN2qeCZbgjmzEoKRynJ1KgWDcB-1DnDQ2Pi%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DTGplPjoArVtAgRIaHgb0zWN%252B2h4%253D",
       "tags": [
         "종이",
         "스퀴시",
@@ -1396,11 +1396,11 @@
       "reviewedAt": "2026-10-23",
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-icecream",
@@ -1419,11 +1419,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Fri, 5 Sep 2025 17:11:47 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fcs5tLm%2FbtsQopOCeks%2FAAAAAAAAAAAAAAAAAAAAAK1X148-xDORJ1rNM7YyX7H_RTK08jT5754PU9WX8mTO%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DFHn5Jx8GvCirrpobjjCZe8sBtuc%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fcs5tLm%2FbtsQopOCeks%2FAAAAAAAAAAAAAAAAAAAAAK1X148-xDORJ1rNM7YyX7H_RTK08jT5754PU9WX8mTO%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DwfcNqN0KZvWb30P8AYUpKf4lu5k%253D",
       "tags": [
         "아이스크림",
         "ice cream",
@@ -1437,11 +1437,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-14",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-14"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-14T15:53:15.733853+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-kitty-square",
@@ -1460,11 +1460,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Sat, 23 Aug 2025 19:26:10 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbvioih%2FbtsP3yGgQtq%2FAAAAAAAAAAAAAAAAAAAAAEHrrbjPtEFTzwMkkzKzA6ZlZMDtS4xUqovoA9VSg5yt%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DOQ2WY5Y4L0RYE1YYK1MskZOFYC0%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbvioih%2FbtsP3yGgQtq%2FAAAAAAAAAAAAAAAAAAAAAEHrrbjPtEFTzwMkkzKzA6ZlZMDtS4xUqovoA9VSg5yt%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DXy46bD1f8AF4QCeMjvscq49BFkA%253D",
       "tags": [
         "산리오",
         "Sanrio",
@@ -1478,11 +1478,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-14",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-14"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-14T15:53:15.733853+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-mini-labubu",
@@ -1501,11 +1501,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Tue, 19 Aug 2025 20:28:42 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbXA1GU%2FbtsPXGxCFTg%2FAAAAAAAAAAAAAAAAAAAAAO8j3wAWqcEIsAnUNB-BWsX9P3b0BE_lBI25pPETEXH1%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DKtnazYlW%252FALBULfiQ5EZN4Yz0rY%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbXA1GU%2FbtsPXGxCFTg%2FAAAAAAAAAAAAAAAAAAAAAO8j3wAWqcEIsAnUNB-BWsX9P3b0BE_lBI25pPETEXH1%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dm5KKB3N6FLXj3C%252BH6p8wsy41Ivo%253D",
       "tags": [
         "라부부",
         "Labubu",
@@ -1520,11 +1520,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-pochacco-square",
@@ -1543,11 +1543,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Tue, 19 Aug 2025 20:13:43 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F40JoF%2FbtsPXJOz0mZ%2FAAAAAAAAAAAAAAAAAAAAAEzSdwM6IvMuTzViWXaSENZ_W3ZRvKcxTuNhwolbKNe9%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Djmiw02X29PxVZNwytKa1%252FQA8%252FZA%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F40JoF%2FbtsPXJOz0mZ%2FAAAAAAAAAAAAAAAAAAAAAEzSdwM6IvMuTzViWXaSENZ_W3ZRvKcxTuNhwolbKNe9%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DZrWupQGhpGZS4TPV%252FU14CubBSS0%253D",
       "tags": [
         "산리오",
         "Sanrio",
@@ -1561,11 +1561,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-sandwich",
@@ -1584,11 +1584,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Thu, 14 Aug 2025 16:40:13 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcGP9jD%2FbtsPR4eUQjp%2FAAAAAAAAAAAAAAAAAAAAAGcSimU2TkWmcRFWpisX5Pu0GGGt7kQnnScZciRlYVm0%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dd8u2cv%252BAXkG%252FuNomL1YUgEgLppM%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcGP9jD%2FbtsPR4eUQjp%2FAAAAAAAAAAAAAAAAAAAAAGcSimU2TkWmcRFWpisX5Pu0GGGt7kQnnScZciRlYVm0%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DK0kFwa3NP3ZxdZKI2juba2WKr1w%253D",
       "tags": [
         "샌드위치",
         "sandwich",
@@ -1602,11 +1602,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-cinnamoroll-square",
@@ -1710,11 +1710,11 @@
       "access": "free",
       "rights": "source-only",
       "craftType": "unknown",
-      "checkedAt": "2026-11-14",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-22",
       "reviewedAt": "2026-10-22",
       "sourcePublishedAt": "Mon, 4 Aug 2025 20:35:21 +0900",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbO2NCT%2FbtsPHLSzneP%2FAAAAAAAAAAAAAAAAAAAAAOdnH58lt3rnZFggipxLUK2UXcuJ1H-kGILT4H78aSn1%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DKy%252BdTohWmrysddhtABaotP3leFk%253D",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbO2NCT%2FbtsPHLSzneP%2FAAAAAAAAAAAAAAAAAAAAAOdnH58lt3rnZFggipxLUK2UXcuJ1H-kGILT4H78aSn1%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dt5Btdel0BwiS1iVHbYhOYctONrA%253D",
       "tags": [
         "라부부",
         "Labubu",
@@ -1729,11 +1729,11 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-14",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-14"
+        "lastConfirmedAt": "2026-12-22"
       },
-      "lastCheckAttempt": "2026-11-14T15:53:15.733853+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "rosazzing-giant-labubu-highlight",
@@ -14993,7 +14993,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742221336/7LSI7L2c66a67CU6rWs64uI.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15002,9 +15002,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15012,7 +15012,7 @@
         "checkedAt": "2026-10-23T15:00:13.042373+00:00",
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742221336"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "sowony-1742220115",
@@ -15032,7 +15032,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742220115/66mU66as7YGs66as7Iqk66eI7Iqk7Iqk7YC07Iuc67aB.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15041,9 +15041,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15052,7 +15052,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742220115"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "sowony-1742218482",
@@ -15072,7 +15072,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742218482/7LSI7L2U7JeQ6rOw.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15081,9 +15081,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15092,7 +15092,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742218482"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "sowony-1742217992",
@@ -15112,7 +15112,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742217992/67CU64KY64KY7Jqw7Jyg.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15121,9 +15121,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15132,7 +15132,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742217992"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "sowony-1742217688",
@@ -15152,7 +15152,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742217688/7JWE7J2064M.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15161,9 +15161,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15172,7 +15172,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742217688"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "sowony-1742216454",
@@ -15192,7 +15192,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742216454/7Iqk7YC07Iuc7KeA6rCR.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-22",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15201,9 +15201,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-22",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-22"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -15211,7 +15211,7 @@
         "checkedAt": "2026-10-23T15:00:20.031612+00:00",
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742216454"
       },
-      "lastCheckAttempt": "2026-11-15T01:07:32.010358+00:00"
+      "lastCheckAttempt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "archive-633d2ea81b65c7a2",
@@ -31753,9 +31753,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0198.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0198/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0196",
@@ -31785,9 +31785,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0196.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0196/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0195",
@@ -31817,9 +31817,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0195.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0195/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0194",
@@ -31849,9 +31849,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0194.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0194/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0193",
@@ -31881,9 +31881,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0193.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0193/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0191",
@@ -31913,9 +31913,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0191.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0191/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0190",
@@ -31945,9 +31945,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0190.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0190/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T18:39:53.691774+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0189",
@@ -31977,9 +31977,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0189.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0189/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T03:59:51.986317+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0188",
@@ -32009,9 +32009,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0188.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0188/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T03:59:51.986317+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0187",
@@ -32041,9 +32041,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0187.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0187/",
-        "checkedAt": "2026-11-17"
+        "checkedAt": "2026-12-22"
       },
-      "detailCheckedAt": "2026-11-17T03:59:51.986317+00:00"
+      "detailCheckedAt": "2026-12-22T16:58:51.964583+00:00"
     },
     {
       "id": "h-squishy0186",
