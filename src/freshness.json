@@ -1,181 +1,182 @@
 {
-  "lastSuccessfulCheck": "2026-12-21T19:14:10.104123+00:00",
+  "lastSuccessfulCheck": "2026-12-22T02:44:42.651949+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "feed-f1feb8fc3eacbefc",
+      "id": "leesaem-rabbit",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-f2700aa26663bb55",
+      "id": "makeit-winter-snacks",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-f3d60a62523935eb",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "marys-printables-paper-squishy-maker",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
+      "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T13:36:41Z"
     },
     {
-      "id": "feed-f3dc64b50ad7d383",
+      "id": "morongborong-10-bakery-cafe-book",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-f54ca72cf1d838ed",
+      "id": "morongborong-12-bag-house",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-f840cba85a5b2dc3",
+      "id": "morongborong-8-ice-cream-shop-book",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-f9bf3bea1bbbd51b",
+      "id": "morongborong-9-hamburger-shop-book",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "feed-fb8f697ce29de712",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-avocado-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "feed-fbe029b511a60256",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-cupcake-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "feed-fc6c108be87d36bd",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-donut-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "feed-fd0cc6ab5fef005e",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-pizza-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "feed-ff5cbf1449d57acd",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-strawberry-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "feed-ffd6ec66544ad9b5",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "onelittleproject-waffle-paper-squishy",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "findyourfidget-butter",
+      "id": "papersquishy-br-collection-100",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "findyourfidget-candy-bag",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "papersquishy-br-pizza",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "funnysquishy-dumpling-toast-sheet",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "papersquishy-br-popsicle",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "gripipi-haerin-book",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "papersquishy-br-rocket",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "gripipi-rice-house",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "papersquishy-br-sheep",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "gripipi-unicorn-house",
-      "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "id": "papersquishy-br-strawberry",
+      "status": "unverified",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-10-24T07:52:36Z"
     },
     {
-      "id": "gripipi-unicorn-wallet",
+      "id": "pokemon-bread",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "h-squishy0037",
+      "id": "rosazzing-cinnamoroll",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "h-squishy0055",
+      "id": "rosazzing-cinnamoroll-square",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "h-squishySet0003",
+      "id": "rosazzing-derpy",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     },
     {
-      "id": "heedal-sanrio-donuts",
+      "id": "rosazzing-giant-labubu-highlight",
       "status": "reachable",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-21"
+      "lastConfirmedAt": "2026-12-22"
     }
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-21T19:14:10.104123+00:00",
+  "lastAttempt": "2026-12-22T02:44:42.651949+00:00",
   "primaryStatus": "reachable",
-  "partialFailure": false
+  "partialFailure": true
 }
