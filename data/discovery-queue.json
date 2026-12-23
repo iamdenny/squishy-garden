@@ -357,7 +357,7 @@
     "reviewedAt": "2026-10-24",
     "status": "published",
     "reviewNote": "Verified the creator’s pattern-download post for a tteokbokki-shop squishy book; linked to 17.73 MB ZIP and tutorial. Commercial use/modification prohibited; creator attribution requested. Download not opened or copied.",
-    "lastSeenAt": "2026-12-23T01:31:36.603829+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
     "title": "말랑말랑 쫀득쫀득! '모보 떡볶이가게' #스퀴시북DIY 신나는 역할놀이!",
     "lastReviewAttempt": "2026-10-24T23:26:50.396621+00:00",
     "creator": "모롱보롱 · morongborong"
@@ -7184,7 +7184,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7198,7 +7198,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-14T15:56:12.961361+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7212,7 +7212,7 @@
     "discoveredVia": "https://squishyidea.com/templates",
     "firstSeenAt": "2026-11-15T16:30:31.498079+00:00",
     "lastSeenAt": "2026-11-21T02:35:52.596755+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Source verification failed: HTTPError"
   },
   {
@@ -7304,8 +7304,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:41 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-23T01:31:36.603829+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7317,8 +7317,8 @@
     "sourcePublishedAt": "Wed, 9 Dec 2026 14:54:17 +0900",
     "status": "pending_review",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-23T01:31:36.603829+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Title does not explicitly offer a free template"
   },
   {
@@ -7372,8 +7372,8 @@
     "status": "pending_review",
     "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
     "firstSeenAt": "2026-12-15T00:37:41.727972+00:00",
-    "lastSeenAt": "2026-12-23T01:31:36.603829+00:00",
-    "lastReviewAttempt": "2026-12-23T01:32:26.416273+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Pattern heading missing"
   },
   {
@@ -7999,6 +7999,48 @@
     "firstSeenAt": "2026-12-19T15:06:16.811343+00:00",
     "lastSeenAt": "2026-12-19T15:06:16.811343+00:00",
     "lastReviewAttempt": "2026-12-19T15:07:01.663112+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "c479f619af7fb533",
+    "sourceId": "squishyguide",
+    "creator": "SquishyGuide",
+    "title": "Large white milk carton squishy printable preview",
+    "url": "https://www.squishyguide.com/en/templates/large-white-milk-carton-paper-squishy",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
+    "firstSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "0df5c70b495af68d",
+    "sourceId": "squishyguide",
+    "creator": "SquishyGuide",
+    "title": "Glitter print snow leopard butter squishy printable preview",
+    "url": "https://www.squishyguide.com/en/templates/glitter-snow-leopard-butter-paper-squishy",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
+    "firstSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
+    "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
+  },
+  {
+    "id": "d28aceee50c2b1f5",
+    "sourceId": "squishyguide",
+    "creator": "SquishyGuide",
+    "title": "Smiling rectangular cheese squishy printable preview",
+    "url": "https://www.squishyguide.com/en/templates/smiling-rectangular-cheese-paper-squishy",
+    "sourcePublishedAt": null,
+    "status": "published",
+    "discoveredVia": "https://www.squishyguide.com/en/download-pack/",
+    "firstSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastSeenAt": "2026-12-23T16:47:30.805846+00:00",
+    "lastReviewAttempt": "2026-12-23T16:48:19.273242+00:00",
     "reviewNote": "Source title, free-template claim and in-article printable evidence verified"
   }
 ]

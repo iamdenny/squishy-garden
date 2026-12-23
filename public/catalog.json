@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "revision": "60b6942660a4e647ad8b133bd8f629e006f0313108baf9ad57a623921c18ae0d",
-  "generatedAt": "2026-12-23T01:32:51.850Z",
-  "updatedAt": "2026-12-23T01:28:55.811255+00:00",
+  "revision": "fccf1d7e637235c83951a623b451d9c733b2f270e92cdb94ce8b2bced84a0430",
+  "generatedAt": "2026-12-23T16:48:48.033Z",
+  "updatedAt": "2026-12-23T16:44:41.679492+00:00",
   "health": {
-    "lastAttempt": "2026-12-23T01:28:55.811255+00:00",
+    "lastAttempt": "2026-12-23T16:44:41.679492+00:00",
     "primaryStatus": "reachable",
     "discovery": [
       {
         "sourceId": "gripipi",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 1
       },
       {
         "sourceId": "rosazzing",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 14
       },
       {
         "sourceId": "ryong",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "sunny",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 3
       },
       {
         "sourceId": "zzoangland",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 10
       },
       {
         "sourceId": "morongborong",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 6
       },
       {
         "sourceId": "leesaem",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 0
       },
       {
         "sourceId": "doran",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "matchingItems": 76
       },
       {
         "sourceId": "squishyguide",
         "status": "reachable",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
-        "matchingItems": 160
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
+        "matchingItems": 163
       },
       {
         "sourceId": "squishyidea",
         "status": "unverified",
-        "checkedAt": "2026-12-23T01:31:36.603829+00:00",
+        "checkedAt": "2026-12-23T16:47:30.805846+00:00",
         "reason": "HTTPError",
         "optional": true
       }
@@ -2849,11 +2849,11 @@
       },
       "health": {
         "status": "unverified",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
         "lastConfirmedAt": "2026-10-23"
       },
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "feed-8c00279888495e28",
@@ -13157,7 +13157,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1758070134/656c642k7Iqk7YC07Iuc67CV7Iqk_7YOQ7ZeY.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13166,9 +13166,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13176,7 +13176,7 @@
         "checkedAt": "2026-10-23T14:59:07.461882+00:00",
         "sourceUrl": "https://www.sowonyplayground.com/shop/1758070134"
       },
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742808107",
@@ -13196,7 +13196,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742808107/7LK066as64W47Yq467aB.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13205,9 +13205,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13215,7 +13215,7 @@
         "checkedAt": "2026-10-23T14:59:09.132213+00:00",
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742808107"
       },
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742723914",
@@ -13235,7 +13235,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742723914/66q97LCc7KeI67Cp.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13244,9 +13244,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13255,7 +13255,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742723914"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742723791",
@@ -13275,7 +13275,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742723791/7IKw7YOA7ZWZ6rWQ.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13284,9 +13284,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13295,7 +13295,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742723791"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742722668",
@@ -13315,7 +13315,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742722668/7Jqw7YyM66Oo7YyM.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13324,9 +13324,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13335,7 +13335,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742722668"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742722270",
@@ -13355,7 +13355,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742722270/67aV7Ja067m17LaV7KCc.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13364,9 +13364,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13375,7 +13375,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742722270"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742722036",
@@ -13395,7 +13395,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742722036/67m867m866Gx7Iqk.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13404,9 +13404,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13415,7 +13415,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742722036"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742719170",
@@ -13435,7 +13435,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742719170/7ZWg66Gc7JyI66eI64WA7J2Y7Yyo7IWY7IO1.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13444,9 +13444,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13455,7 +13455,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742719170"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742718923",
@@ -13475,7 +13475,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742718923/64yV64yV7LyA7Ja07IK066Gx.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13484,9 +13484,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13495,7 +13495,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742718923"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742718199",
@@ -13515,7 +13515,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742718199/7IOd7J287LaV7ZWY7YyM7Yuw.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13524,9 +13524,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13535,7 +13535,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742718199"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742717685",
@@ -13555,7 +13555,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742717685/64E7Yag66as64uk66eI6rOg7LmY.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13564,9 +13564,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13575,7 +13575,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742717685"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742714887",
@@ -13595,7 +13595,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742714887/64us7Yag6rm97J2065ah7KeR.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13604,9 +13604,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13615,7 +13615,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742714887"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742713853",
@@ -13635,7 +13635,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742713853/6rWs66aE7JqU7KCV66q97YKk7Iqk.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13644,9 +13644,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13655,7 +13655,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742713853"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742713310",
@@ -13675,7 +13675,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742713310/7Jqw7KO866CI7J247KCA.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13684,9 +13684,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13695,7 +13695,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742713310"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742713157",
@@ -13715,7 +13715,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742713157/7ZW07Lap7Ye07LmY64yA7J6R7KCE.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13724,9 +13724,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13735,7 +13735,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742713157"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742712907",
@@ -13755,7 +13755,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742712907/7IiY67CV7IaM64uk7KeR6r646646riw.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13764,9 +13764,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13775,7 +13775,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742712907"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742712196",
@@ -13795,7 +13795,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742712196/7LqQ66as67mE7JWI7Yag7Yag7JuM7YSw7YyM7YGs.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13804,9 +13804,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13815,7 +13815,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742712196"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742711728",
@@ -13835,7 +13835,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742711728/7J207IOB7ZWc64KY65287J2Y7JWo66as7Iqk.jpg",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13844,9 +13844,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13855,7 +13855,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742711728"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742711543",
@@ -13875,7 +13875,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742711543/7JWE7J207Iqk7YGs66a86rCA6rKM.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13884,9 +13884,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13895,7 +13895,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742711543"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T16:27:39.702727+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742711359",
@@ -13915,7 +13915,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742711359/6rOk7Lap7YOQ7ZeY64yA.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13924,9 +13924,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13935,7 +13935,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742711359"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T16:27:39.702727+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742711180",
@@ -13955,7 +13955,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742711180/7J247Ja06rO17KO8.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -13964,9 +13964,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -13975,7 +13975,7 @@
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742711180"
       },
       "craftType": "book",
-      "lastCheckAttempt": "2026-11-15T16:27:39.702727+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742707426",
@@ -13995,7 +13995,7 @@
       "access": "paid",
       "rights": "source-only",
       "thumbnail": "https://sowonyplayground.com/data/item/1742707426/7J2R7JuQ67SJ.jpg",
-      "checkedAt": "2026-11-15",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -14004,9 +14004,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-15",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-15"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-product-page-v1",
@@ -14014,7 +14014,7 @@
         "checkedAt": "2026-10-23T14:59:36.758248+00:00",
         "sourceUrl": "https://www.sowonyplayground.com/shop/1742707426"
       },
-      "lastCheckAttempt": "2026-11-15T16:27:39.702727+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "sowony-1742364776",
@@ -15269,8 +15269,8 @@
       "difficulty": "unknown",
       "access": "free",
       "rights": "source-only",
-      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCAHuZ%2FbtrQPeNJ5fn%2FAAAAAAAAAAAAAAAAAAAAANErOW9KXNspvCZE6GF8ZHMggo9hVXMorfWr3AogZCuY%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DiHzDdl3SlTfWQpMFL5zHs4jNugg%253D",
-      "checkedAt": "2026-11-16",
+      "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCAHuZ%2FbtrQPeNJ5fn%2FAAAAAAAAAAAAAAAAAAAAANErOW9KXNspvCZE6GF8ZHMggo9hVXMorfWr3AogZCuY%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Du6XUOQvx76kT33YWJWBsdPKArAw%253D",
+      "checkedAt": "2026-12-23",
       "firstSeenAt": "2026-10-23",
       "tags": [
         "스퀴시",
@@ -15279,9 +15279,9 @@
       ],
       "health": {
         "status": "reachable",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-23",
         "lastConfirmedStatus": "reachable",
-        "lastConfirmedAt": "2026-11-16"
+        "lastConfirmedAt": "2026-12-23"
       },
       "verification": {
         "method": "editorial-archive-article-v1",
@@ -15289,7 +15289,7 @@
         "checkedAt": "2026-10-23T14:56:52.166161+00:00",
         "sourceUrl": "https://ryongryongkid.tistory.com/451"
       },
-      "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+      "lastCheckAttempt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "archive-66f01e576628e4f6",
@@ -29806,6 +29806,123 @@
       "lastCheckAttempt": "2026-12-19T23:55:36.484931+00:00"
     },
     {
+      "id": "feed-c479f619af7fb533",
+      "title": {
+        "ko": "Large white milk carton squishy Paper Squishy",
+        "en": "Large white milk carton squishy Paper Squishy",
+        "ja": "Large white milk carton squishy Paper Squishy"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/large-white-milk-carton-paper-squishy"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/large-white-milk-carton-paper-squishy/large-white-milk-carton-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
+      "checkedAt": "2026-12-23",
+      "firstSeenAt": "2026-12-23",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-23",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-23"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-23T16:48:19.273242+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/large-white-milk-carton-paper-squishy"
+      }
+    },
+    {
+      "id": "feed-0df5c70b495af68d",
+      "title": {
+        "ko": "Glitter print snow leopard butter squishy Paper Squishy",
+        "en": "Glitter print snow leopard butter squishy Paper Squishy",
+        "ja": "Glitter print snow leopard butter squishy Paper Squishy"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/glitter-snow-leopard-butter-paper-squishy"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/glitter-snow-leopard-butter-paper-squishy/glitter-snow-leopard-butter-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
+      "checkedAt": "2026-12-23",
+      "firstSeenAt": "2026-12-23",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-23",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-23"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-23T16:48:19.273242+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/glitter-snow-leopard-butter-paper-squishy"
+      }
+    },
+    {
+      "id": "feed-d28aceee50c2b1f5",
+      "title": {
+        "ko": "Smiling rectangular cheese squishy Paper Squishy",
+        "en": "Smiling rectangular cheese squishy Paper Squishy",
+        "ja": "Smiling rectangular cheese squishy Paper Squishy"
+      },
+      "titleLanguage": "en",
+      "urls": {
+        "ko": "https://www.squishyguide.com/en/templates/smiling-rectangular-cheese-paper-squishy"
+      },
+      "creator": "SquishyGuide",
+      "kind": "external",
+      "category": "play",
+      "difficulty": "unknown",
+      "access": "free",
+      "rights": "source-only",
+      "thumbnail": "https://assets.squishyguide.com/assets/templates/smiling-rectangular-cheese-paper-squishy/smiling-rectangular-cheese-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
+      "checkedAt": "2026-12-23",
+      "firstSeenAt": "2026-12-23",
+      "sourcePublishedAt": null,
+      "tags": [
+        "스퀴시",
+        "squishy",
+        "スクイーズ"
+      ],
+      "health": {
+        "status": "reachable",
+        "checkedAt": "2026-12-23",
+        "lastConfirmedStatus": "reachable",
+        "lastConfirmedAt": "2026-12-23"
+      },
+      "verification": {
+        "method": "approved-listing-and-file-v1",
+        "sourceId": "squishyguide",
+        "checkedAt": "2026-12-23T16:48:19.273242+00:00",
+        "sourceUrl": "https://www.squishyguide.com/en/templates/smiling-rectangular-cheese-paper-squishy"
+      }
+    },
+    {
       "id": "h-squishy0260",
       "title": {
         "ko": "리본 단 크리스마스 종",
@@ -30985,9 +31102,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0222.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0222/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0221",
@@ -31017,9 +31134,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0221.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0221/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0220",
@@ -31049,9 +31166,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0220.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0220/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0219",
@@ -31081,9 +31198,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0219.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0219/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0218",
@@ -31113,9 +31230,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0218.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0218/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0217",
@@ -31145,9 +31262,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0217.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0217/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0216",
@@ -31177,9 +31294,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0216.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0216/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0215",
@@ -31209,9 +31326,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0215.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0215/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0214",
@@ -31241,9 +31358,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0214.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0214/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T18:13:06.461320+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0213",
@@ -31273,9 +31390,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0213.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0213/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T02:57:58.730985+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0212",
@@ -31305,9 +31422,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0212.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0212/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T02:57:58.730985+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0211",
@@ -31337,9 +31454,9 @@
           "https://hyeriming.com/downloads/squishy/squishy0211.jpg"
         ],
         "sourceUrl": "https://hyeriming.com/ko/print/squishy0211/",
-        "checkedAt": "2026-11-18"
+        "checkedAt": "2026-12-23"
       },
-      "detailCheckedAt": "2026-11-18T02:57:58.730985+00:00"
+      "detailCheckedAt": "2026-12-23T16:44:41.679492+00:00"
     },
     {
       "id": "h-squishy0210",
