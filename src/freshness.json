@@ -1,181 +1,193 @@
 {
-  "lastSuccessfulCheck": "2026-12-23T16:44:41.679492+00:00",
+  "lastSuccessfulCheck": "2026-12-24T16:38:31.508116+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "sowony-1742707426",
+      "id": "feed-0df5c70b495af68d",
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     {
-      "id": "sowony-1742711180",
+      "id": "feed-c479f619af7fb533",
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     {
-      "id": "sowony-1742711359",
+      "id": "feed-d28aceee50c2b1f5",
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     {
-      "id": "sowony-1742711543",
+      "id": "sowony-1776837137",
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     {
-      "id": "72page-chips",
+      "id": "sowony-1790815556",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "sowony-sweet-game",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "squishy-butter-100",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "archive-2113b82722f9e173",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "archive-2a65313580ed5799",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "archive-428139753e46ac93",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "archive-444b2c4b704f4942",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "archive-47296e1b8c1835d4",
+      "status": "reachable",
+      "checkedAt": "2026-12-24",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-24"
+    },
+    {
+      "id": "squishyidea-avocado-paper-squishy-template",
       "status": "unverified",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "archive-1f11ff29a0c1538f",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-boba-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742711728",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-butter-squishy-paper-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742712196",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-candy-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742712907",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-cheese-squishy-idea-pack",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742713157",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-cookie-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742713310",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-cupcake-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742713853",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-cute-snack-bag-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742714887",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-dumpling-squishy-pdf-pattern",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742717685",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-ice-cream-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742718199",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-ice-cube-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     },
     {
-      "id": "sowony-1742718923",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "id": "squishyidea-pizza-paper-squishy-template",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742719170",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742722036",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742722270",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742722668",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742723791",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742723914",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1742808107",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
-    },
-    {
-      "id": "sowony-1758070134",
-      "status": "reachable",
-      "checkedAt": "2026-12-23",
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-11-16"
     }
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-23T16:44:41.679492+00:00",
+  "lastAttempt": "2026-12-24T16:38:31.508116+00:00",
   "primaryStatus": "reachable",
   "partialFailure": true
 }

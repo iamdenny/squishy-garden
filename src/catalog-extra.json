@@ -42,15 +42,15 @@
     "difficulty": "unknown",
     "access": "paid",
     "rights": "source-only",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-24",
     "thumbnail": "https://sowonyplayground.com/data/item/1742360912/64us7L2k6rKM7J6E67aB.jpg",
     "firstSeenAt": "2026-10-22",
     "craftType": "book",
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-product-page-v1",
@@ -58,7 +58,7 @@
       "checkedAt": "2026-10-23T14:59:50.093933+00:00",
       "sourceUrl": "https://www.sowonyplayground.com/shop/1742360912"
     },
-    "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "pokemon-bread",
@@ -12446,7 +12446,7 @@
     "access": "paid",
     "rights": "source-only",
     "thumbnail": "https://sowonyplayground.com/data/item/1790815556/64uk7Jq066Gc65Oc7I2464Sk7J282.png",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -12455,9 +12455,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-product-page-v1",
@@ -12465,7 +12465,7 @@
       "checkedAt": "2026-10-23T14:59:04.554742+00:00",
       "sourceUrl": "https://www.sowonyplayground.com/shop/1790815556"
     },
-    "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "sowony-1776837137",
@@ -12485,7 +12485,7 @@
     "access": "paid",
     "rights": "source-only",
     "thumbnail": "https://sowonyplayground.com/data/item/1776837137/7Y647J2Y7KCQ64Og64Og7Iqk7YC07Iuc.jpg",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -12494,9 +12494,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-product-page-v1",
@@ -12504,7 +12504,7 @@
       "checkedAt": "2026-10-23T14:59:06.020569+00:00",
       "sourceUrl": "https://www.sowonyplayground.com/shop/1776837137"
     },
-    "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "sowony-1758070134",
@@ -14714,8 +14714,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbQdDbK%2FbtrOEgMYvSY%2FAAAAAAAAAAAAAAAAAAAAAGpYAhyGw8kY4z04u81qWGqs-XeBxkSccD6tKy_sTqzZ%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D4%252F%252BtReAmObdw%252BCAPZeazQsFCsr8%253D",
-    "checkedAt": "2026-11-16",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbQdDbK%2FbtrOEgMYvSY%2FAAAAAAAAAAAAAAAAAAAAAGpYAhyGw8kY4z04u81qWGqs-XeBxkSccD6tKy_sTqzZ%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dkw5jtpoKiqSd%252Fu9BF78gmhORR70%253D",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14724,9 +14724,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14734,7 +14734,7 @@
       "checkedAt": "2026-10-23T14:57:02.357681+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/413"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "archive-7830cf2b4f79ab27",
@@ -14870,8 +14870,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcM6nba%2FbtrLwAhRUze%2FAAAAAAAAAAAAAAAAAAAAAMZI3apUNkCikPxBAp_ZOYyct-DVwtZT9AoiYGgyMUQg%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dt%252BL97a24BWD8Meokg0od1LW%252ByWY%253D",
-    "checkedAt": "2026-11-16",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcM6nba%2FbtrLwAhRUze%2FAAAAAAAAAAAAAAAAAAAAAMZI3apUNkCikPxBAp_ZOYyct-DVwtZT9AoiYGgyMUQg%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DX2HjsCFgfjl%252Fg0C6mU5%252FKYId94w%253D",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14880,9 +14880,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14891,7 +14891,7 @@
       "sourceUrl": "https://ryongryongkid.tistory.com/395"
     },
     "craftType": "book",
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "archive-2113b82722f9e173",
@@ -14910,8 +14910,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FPSvfS%2FbtrKcvIuwjh%2FAAAAAAAAAAAAAAAAAAAAAOXDAU2iseTM0WCGrXGThF_npGQdWlO5Wry2EjBKj4dm%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D8KS6V9azHc8VieZ3ZME8lBxDxFE%253D",
-    "checkedAt": "2026-11-16",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FPSvfS%2FbtrKcvIuwjh%2FAAAAAAAAAAAAAAAAAAAAAOXDAU2iseTM0WCGrXGThF_npGQdWlO5Wry2EjBKj4dm%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DC%252FG7IMAtMiLlAef6PkmVnzZbHRo%253D",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14920,9 +14920,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14930,7 +14930,7 @@
       "checkedAt": "2026-10-23T14:57:13.040149+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/393"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "archive-47296e1b8c1835d4",
@@ -14949,8 +14949,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcWEzl9%2FbtrIEcEDBem%2FAAAAAAAAAAAAAAAAAAAAAMioW9U8pUID4WcOypAVzRGzmpkkoP4KHkk_xoDQRl0T%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DtkzOEhG1LjE4%252F2JBR3A6HL9P8sY%253D",
-    "checkedAt": "2026-11-16",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcWEzl9%2FbtrIEcEDBem%2FAAAAAAAAAAAAAAAAAAAAAMioW9U8pUID4WcOypAVzRGzmpkkoP4KHkk_xoDQRl0T%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DLlq77ledMZHYZVZUlsz%252FUTagwQ4%253D",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14959,9 +14959,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14969,7 +14969,7 @@
       "checkedAt": "2026-10-23T14:57:17.333314+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/302"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "archive-f550ba4edf71e814",
@@ -15495,8 +15495,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FKxvyJ%2FbtsHZg1K9qT%2FAAAAAAAAAAAAAAAAAAAAAOe9GrzHArRczYYn6NDigziiHJwDMMiBAtgnYC4v1sKx%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DaE6MYO9UJDmKclLsJaDWtNFKAiU%253D",
-    "checkedAt": "2026-11-16",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FKxvyJ%2FbtsHZg1K9qT%2FAAAAAAAAAAAAAAAAAAAAAOe9GrzHArRczYYn6NDigziiHJwDMMiBAtgnYC4v1sKx%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DzsEQQVB8%252FNG%252B3GhCgIAbhMPdpxw%253D",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15505,9 +15505,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15515,7 +15515,7 @@
       "checkedAt": "2026-10-23T14:57:49.614033+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EB%A9%9C%EB%A1%9C%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "archive-819ff9458ec805b6",
@@ -15818,8 +15818,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -15831,7 +15832,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-butter-squishy-paper-template",
@@ -15861,8 +15862,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -15874,7 +15876,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-cheese-squishy-idea-pack",
@@ -15904,8 +15906,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -15917,7 +15920,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-ice-cube-paper-squishy-template",
@@ -15947,8 +15950,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -15960,7 +15964,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-strawberry-milk-carton-squishy-template",
@@ -16033,8 +16037,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16046,7 +16051,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-cookie-paper-squishy-template",
@@ -16076,8 +16081,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16089,7 +16095,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-watermelon-paper-squishy-template",
@@ -16162,8 +16168,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16175,7 +16182,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-candy-paper-squishy-template",
@@ -16205,8 +16212,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16218,7 +16226,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-ice-cream-paper-squishy-template",
@@ -16248,8 +16256,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16261,7 +16270,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-pizza-paper-squishy-template",
@@ -16291,8 +16300,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16304,7 +16314,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-avocado-paper-squishy-template",
@@ -16334,8 +16344,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16347,7 +16358,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "squishyidea-cupcake-paper-squishy-template",
@@ -16377,8 +16388,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-24",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16390,7 +16402,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "etsy-4585556941",
@@ -16704,7 +16716,7 @@
     "access": "free",
     "rights": "source-only",
     "thumbnail": "https://squishy-butter.com/img/og-image.jpg",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-10-24",
     "tags": [
       "스퀴시",
@@ -16713,9 +16725,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "editorial-source-review",
@@ -16724,7 +16736,7 @@
       "sourceUrl": "https://www.squishy-butter.com/diy/",
       "detail": "One free browser tool/page with 100 selectable butter-wrapper designs and a coloring sheet; exports an A4 or US Letter PDF. Counted as one collection resource."
     },
-    "lastCheckAttempt": "2026-11-16T01:09:09.164250+00:00"
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "cubimini-paper-squishmallows",
@@ -29189,8 +29201,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://assets.squishyguide.com/assets/templates/large-white-milk-carton-paper-squishy/large-white-milk-carton-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
-    "checkedAt": "2026-12-23",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/large-white-milk-carton-paper-squishy/large-white-milk-carton-paper-squishy-20261224-fit-r82-cover.webp?v=20261224-fit-r82",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-12-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -29200,16 +29212,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-23T16:48:19.273242+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/large-white-milk-carton-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/large-white-milk-carton-paper-squishy",
+      "lastRecheckAt": "2026-12-24T16:38:31.508116+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "feed-0df5c70b495af68d",
@@ -29228,8 +29243,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://assets.squishyguide.com/assets/templates/glitter-snow-leopard-butter-paper-squishy/glitter-snow-leopard-butter-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
-    "checkedAt": "2026-12-23",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/glitter-snow-leopard-butter-paper-squishy/glitter-snow-leopard-butter-paper-squishy-20261224-fit-r82-cover.webp?v=20261224-fit-r82",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-12-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -29239,16 +29254,19 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-23T16:48:19.273242+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/glitter-snow-leopard-butter-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/glitter-snow-leopard-butter-paper-squishy",
+      "lastRecheckAt": "2026-12-24T16:38:31.508116+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   },
   {
     "id": "feed-d28aceee50c2b1f5",
@@ -29267,8 +29285,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://assets.squishyguide.com/assets/templates/smiling-rectangular-cheese-paper-squishy/smiling-rectangular-cheese-paper-squishy-20261223-studio-r61-cover.webp?v=20261223-studio-r61",
-    "checkedAt": "2026-12-23",
+    "thumbnail": "https://assets.squishyguide.com/assets/templates/smiling-rectangular-cheese-paper-squishy/smiling-rectangular-cheese-paper-squishy-20261224-fit-r82-cover.webp?v=20261224-fit-r82",
+    "checkedAt": "2026-12-24",
     "firstSeenAt": "2026-12-23",
     "sourcePublishedAt": null,
     "tags": [
@@ -29278,15 +29296,18 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-23"
+      "lastConfirmedAt": "2026-12-24"
     },
     "verification": {
       "method": "approved-listing-and-file-v1",
       "sourceId": "squishyguide",
       "checkedAt": "2026-12-23T16:48:19.273242+00:00",
-      "sourceUrl": "https://www.squishyguide.com/en/templates/smiling-rectangular-cheese-paper-squishy"
-    }
+      "sourceUrl": "https://www.squishyguide.com/en/templates/smiling-rectangular-cheese-paper-squishy",
+      "lastRecheckAt": "2026-12-24T16:38:31.508116+00:00",
+      "latestStatus": "verified"
+    },
+    "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
   }
 ]
