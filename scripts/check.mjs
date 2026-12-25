@@ -61,8 +61,9 @@ for(const lang of config.locales){
  assert(detail.includes(`href="/${lang}/how-to-make/"`),'Pattern pages must link the how-to-make guide');
 }
 const koGuide=await readFile('dist/ko/how-to-make/index.html','utf8');
-assert(koGuide.includes('<title>종이 스퀴시 만드는 법 |'));
-assert(koGuide.includes('<h1>종이 스퀴시 만드는 법</h1>'));
+assert(koGuide.includes('<title>스퀴시 도안 PDF 무료 인쇄 · 종이 스퀴시 만드는 법 |'));
+assert(koGuide.includes('<h1>스퀴시 도안 PDF 무료 인쇄 · 종이 스퀴시 만드는 법</h1>'));
+assert(koGuide.includes('FAQPage')&&koGuide.includes('/ko/collections/food/'),'Korean hub must carry FAQ schema and shape collection links');
 const root=await readFile('dist/index.html','utf8');
 assert(root.includes('<html lang="ko">'));
 assert(root.includes(`rel="canonical" href="https://${config.domain}/ko/"`));
