@@ -1203,7 +1203,7 @@
     "access": "free",
     "rights": "source-only",
     "craftType": "unknown",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-22",
     "reviewedAt": "2026-10-22",
     "thumbnail": "https://blogthumb.pstatic.net/MjAyNTAyMDVfMTc5/MDAxNzM4NzQ0ODc1OTg4.fp21A9CO5A-X23UAdcU46U1-Ta90SWklBZJCVJdsdzgg.ZEn_0HMhPBAZOHFD4YZQwkpZGMZAXyU_Nm8Bkl2iJHYg.JPEG/IMG_9173.JPG?type=w2",
@@ -1222,11 +1222,11 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-26"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "makeit-winter-snacks",
@@ -1288,7 +1288,7 @@
     "access": "unknown",
     "rights": "source-only",
     "craftType": "unknown",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-22",
     "reviewedAt": "2026-10-22",
     "thumbnail": "https://blogthumb.pstatic.net/MjAyNDEyMjJfMTY2/MDAxNzM0ODUyODMwMjM0.6RGPJJvVKCQFO2mHB3olgje-ECbyCxaA7NrNfaVto3sg.uNsghNpRncQvtbhxng0P4q3gvSQTu9W1nKUgv2W3Pp8g.JPEG/IMG_1471.JPG?type=w2",
@@ -1310,11 +1310,11 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-26"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "feed-e7ea52e56c597665",
@@ -14597,8 +14597,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCaKXb%2FbtrSvy5LXr3%2FAAAAAAAAAAAAAAAAAAAAAJefhGkcmhax58D5pcBn4yeHPEQiP7t8xDlkIe3yuPhI%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DawH3E%252BXHGCvNVGoEacCfdOZUtws%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCaKXb%2FbtrSvy5LXr3%2FAAAAAAAAAAAAAAAAAAAAAJefhGkcmhax58D5pcBn4yeHPEQiP7t8xDlkIe3yuPhI%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DrfZUNsum5bvSPFJKLiAIgCuFOmo%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14607,9 +14607,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14617,7 +14617,7 @@
       "checkedAt": "2026-10-23T14:56:50.706391+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/463"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-1f11ff29a0c1538f",
@@ -14675,8 +14675,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbBFRdB%2FbtrOCYGxuAb%2FAAAAAAAAAAAAAAAAAAAAAKjfdKnGmL1kKiDovr6Ooj_HNmRALRvZd00KCb9WDtNq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D5hhs42rTgik6tiLHn5SCxlF1KN8%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbBFRdB%2FbtrOCYGxuAb%2FAAAAAAAAAAAAAAAAAAAAAKjfdKnGmL1kKiDovr6Ooj_HNmRALRvZd00KCb9WDtNq%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D9%252Fqt2%252FN5cjeYBNu0qE%252B%252BK4JSakc%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14685,9 +14685,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14695,7 +14695,7 @@
       "checkedAt": "2026-10-23T14:57:00.926770+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/414"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-444b2c4b704f4942",
@@ -14753,8 +14753,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FnZvD2%2FbtrOC6ke1fE%2FAAAAAAAAAAAAAAAAAAAAAJBJ_DcxZlQunovgSHDSIsGloKieT-4enFY_7YRKENxR%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DSRckjTzc1I5QsxdIUSOCN7tOIeM%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FnZvD2%2FbtrOC6ke1fE%2FAAAAAAAAAAAAAAAAAAAAAJBJ_DcxZlQunovgSHDSIsGloKieT-4enFY_7YRKENxR%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DbyYyI4ZH3LSTBxxhOGZCRvXFMLQ%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14763,9 +14763,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14773,7 +14773,7 @@
       "checkedAt": "2026-10-23T14:57:03.920741+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/412"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-6e020fb49cec8b02",
@@ -14792,8 +14792,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fd2J7hz%2FbtrOB1dbzyc%2FAAAAAAAAAAAAAAAAAAAAALCT5BjkANch-wQyo14Da-7pYU_qh8hTP7a5B8BYSboI%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DZb5V%252FUOaLxVOIAhB%252B8oc2LgYMRY%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fd2J7hz%2FbtrOB1dbzyc%2FAAAAAAAAAAAAAAAAAAAAALCT5BjkANch-wQyo14Da-7pYU_qh8hTP7a5B8BYSboI%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DPOPGXjYCzGZlWinEK%252BHsidvfK8c%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14802,9 +14802,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14812,7 +14812,7 @@
       "checkedAt": "2026-10-23T14:57:06.982549+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/410"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-97e484ca99e09bf1",
@@ -14831,8 +14831,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbhEqpm%2FbtrNANzsrZJ%2FAAAAAAAAAAAAAAAAAAAAAMrFaVBV0Wb-otatcKiPSWQHpIFCw2lOWlHYp51l_ws_%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DSW6%252FD0yXPotbtyII9%252BKHr%252BuXQwA%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbhEqpm%2FbtrNANzsrZJ%2FAAAAAAAAAAAAAAAAAAAAAMrFaVBV0Wb-otatcKiPSWQHpIFCw2lOWlHYp51l_ws_%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DFWKV%252FQrikQRm4WS0IJK4a3hGjJo%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -14841,9 +14841,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -14851,7 +14851,7 @@
       "checkedAt": "2026-10-23T14:57:08.623512+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/407"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-428139753e46ac93",
@@ -15066,8 +15066,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbgJOXj%2FbtrHumUR6Bx%2FAAAAAAAAAAAAAAAAAAAAAMf8v8r0SLX3HPwz2Kd-F6YRCLtLzxXVKWeG0H3a71RN%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DBpAtU3xLeB6rtawkFfhVuDAWK3A%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbgJOXj%2FbtrHumUR6Bx%2FAAAAAAAAAAAAAAAAAAAAAMf8v8r0SLX3HPwz2Kd-F6YRCLtLzxXVKWeG0H3a71RN%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DglQTw34%252BbIJP5XU4LkVvNpyOkrw%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15076,9 +15076,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15086,7 +15086,7 @@
       "checkedAt": "2026-10-23T14:57:23.332112+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/286"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-50f08e25fb6c6602",
@@ -15105,8 +15105,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcErRry%2FbtrGS50aTR3%2FAAAAAAAAAAAAAAAAAAAAAEN-Gg7iFd-E5GidPKm9eOuZBZACsI0BKS0aAl0RTeRy%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DoBDXRiE4fwOONWJHPWlaiN8%252FcIM%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcErRry%2FbtrGS50aTR3%2FAAAAAAAAAAAAAAAAAAAAAEN-Gg7iFd-E5GidPKm9eOuZBZACsI0BKS0aAl0RTeRy%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DUeGmHN6n73BnMcKnYkDVl0M%252B%252BF4%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15115,9 +15115,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15125,7 +15125,7 @@
       "checkedAt": "2026-10-23T14:57:26.222656+00:00",
       "sourceUrl": "https://ryongryongkid.tistory.com/277"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-f9d484611562826b",
@@ -15183,8 +15183,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F5r1Jt%2FbtsMcPxmqIt%2FAAAAAAAAAAAAAAAAAAAAABQm4QXke5DaXhjzMmgAeXamdjJUq10eEoP8tu5V9NBU%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D%252FIauUNu5MX01wlJlFguDsptzHEo%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F5r1Jt%2FbtsMcPxmqIt%2FAAAAAAAAAAAAAAAAAAAAABQm4QXke5DaXhjzMmgAeXamdjJUq10eEoP8tu5V9NBU%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DJLR6XFhy6huUDYaeQ9ku6tbvt9c%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15193,9 +15193,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15203,7 +15203,7 @@
       "checkedAt": "2026-10-23T14:57:40.472260+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%8A%88%ED%8C%85%EC%8A%A4%ED%83%80-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EC%98%A4%EB%A1%9C%EB%9D%BC%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-f344324f6edea9c5",
@@ -15261,8 +15261,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fqc0MU%2FbtsIIBXBNNp%2FAAAAAAAAAAAAAAAAAAAAAPdq84dgEOJTedUpDPnB0khajiYzoO5aTEMm0vdxdqrQ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D7HqZ4b6oo2ZFbylm5X23GvvhSm0%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fqc0MU%2FbtsIIBXBNNp%2FAAAAAAAAAAAAAAAAAAAAAPdq84dgEOJTedUpDPnB0khajiYzoO5aTEMm0vdxdqrQ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DWn3JLUaaLkDdAq10ggddX1eqCSI%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15271,9 +15271,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15281,7 +15281,7 @@
       "checkedAt": "2026-10-23T14:57:42.747925+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EB%A7%88%EC%B9%B4%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-b3b560119fc72bc9",
@@ -15378,8 +15378,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrZ4Bl%2FbtsIsCu2PiT%2FAAAAAAAAAAAAAAAAAAAAAFHLn7YcdOtRbIbS7gPgHeYTRZ-AKICHpY4AwzNFqkGb%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dyc%252B1PjtzQFTrmPilPh6iUDuDEr0%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrZ4Bl%2FbtsIsCu2PiT%2FAAAAAAAAAAAAAAAAAAAAAFHLn7YcdOtRbIbS7gPgHeYTRZ-AKICHpY4AwzNFqkGb%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DxYzdU8ZKF273Bwhd9S7gqiYBbWU%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15388,9 +15388,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15398,7 +15398,7 @@
       "checkedAt": "2026-10-23T14:57:46.187642+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EC%9A%94%EA%B1%B0%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-be1df6979938a709",
@@ -15456,8 +15456,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbeKiQ7%2FbtsIkijPi5f%2FAAAAAAAAAAAAAAAAAAAAAM1kJziWAoNIMmMqK8_QMGAu8Qjm1yVRCIu5WOzArrxG%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DWmm1hTnWnSWV0UYwV3UoNSVkgKs%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbeKiQ7%2FbtsIkijPi5f%2FAAAAAAAAAAAAAAAAAAAAAM1kJziWAoNIMmMqK8_QMGAu8Qjm1yVRCIu5WOzArrxG%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DaZQEuJZEu5qGzQJGBsuLC4r73dI%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15466,9 +15466,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15476,7 +15476,7 @@
       "checkedAt": "2026-10-23T14:57:48.473689+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%82%B0%EB%A6%AC%EC%98%A4-%EC%BF%A0%EB%A1%9C%EB%AF%B8%ED%95%BC%EB%9F%AC%EC%9C%88-%EC%BD%94%EC%8A%A4%ED%8A%AC-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-2a65313580ed5799",
@@ -15534,8 +15534,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fci6AM0%2FbtsHPM0mOOW%2FAAAAAAAAAAAAAAAAAAAAABs3dKo3xPbs5506jeXej7yfLHQWMzoi0M4ZTl5AvUyU%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DcEzTKo6xbNnLMM2rxRPtYM68VIM%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fci6AM0%2FbtsHPM0mOOW%2FAAAAAAAAAAAAAAAAAAAAABs3dKo3xPbs5506jeXej7yfLHQWMzoi0M4ZTl5AvUyU%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DLVaXjH9kqw3s7%252F2dNkpJpg6fjBM%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15544,9 +15544,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15554,7 +15554,7 @@
       "checkedAt": "2026-10-23T14:57:50.774769+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%82%B0%EB%A6%AC%EC%98%A4-%EC%8B%9C%EB%82%98%EB%AA%A8%EB%A1%A4-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-874ace6504510661",
@@ -15573,8 +15573,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbCywr7%2FbtsG2VQEu2f%2FAAAAAAAAAAAAAAAAAAAAAM96BwL7_ZX_Ry1PWQsFnADiFIPuDjk7lwzTZ9Aq8aBe%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DHu7oxcjCZLwS1VrQbj3x%252FcQo0tk%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbCywr7%2FbtsG2VQEu2f%2FAAAAAAAAAAAAAAAAAAAAAM96BwL7_ZX_Ry1PWQsFnADiFIPuDjk7lwzTZ9Aq8aBe%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DNv8QtdJcyYXd0jVkZOVHjQXhtwo%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15583,9 +15583,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15593,7 +15593,7 @@
       "checkedAt": "2026-10-23T14:57:51.915924+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EC%83%88%EC%BD%A4%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-91dce349f561cc0d",
@@ -15612,8 +15612,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fk2pM7%2FbtsGZtApbLX%2FAAAAAAAAAAAAAAAAAAAAAGetP4SywPvuuEVGqlvkgpXbN-7l-GfccvjW3culMjAo%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D7%252B6fNw3CoYfobXJdb0u3EXGAX1M%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fk2pM7%2FbtsGZtApbLX%2FAAAAAAAAAAAAAAAAAAAAAGetP4SywPvuuEVGqlvkgpXbN-7l-GfccvjW3culMjAo%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DHSW55Z7K2bZVS1wmhwXxV2IOO6o%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15622,9 +15622,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15632,7 +15632,7 @@
       "checkedAt": "2026-10-23T14:57:53.068815+00:00",
       "sourceUrl": "https://rosazzing.tistory.com/entry/%EB%A1%9C%EC%82%AC%EC%B0%A1%EC%9D%98-%EC%8A%A4%ED%80%B4%EC%8B%9C-%EC%BA%90%EC%B9%98%ED%8B%B0%EB%8B%88%ED%95%91-%EB%8B%AC%EC%BD%A4%ED%95%91-%EC%8A%A4%ED%80%B4%EC%8B%9C%EB%A7%90%EB%9E%91%EC%9D%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%AC%B4%EB%A3%8C-%EB%8F%84%EC%95%88"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-e7ebb3feba227c65",
@@ -15690,8 +15690,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbLv9ny%2FbtrMDDqRT5a%2FAAAAAAAAAAAAAAAAAAAAAO5R2tjDceK1icyFAUVuj7KDgqGte4gaRAOo19dlUEKO%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DaRmr9tALCEpCjLdAHyaCptAtCo4%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbLv9ny%2FbtrMDDqRT5a%2FAAAAAAAAAAAAAAAAAAAAAO5R2tjDceK1icyFAUVuj7KDgqGte4gaRAOo19dlUEKO%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D%252FqzrzYP9OXLF0OI1c4jzt5jCzF4%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15700,9 +15700,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15710,7 +15710,7 @@
       "checkedAt": "2026-10-23T14:57:57.017458+00:00",
       "sourceUrl": "https://flameofyou.tistory.com/212"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-79e550c9a2fd52ce",
@@ -15729,8 +15729,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FVfs9z%2FbtrsytU7SCz%2FAAAAAAAAAAAAAAAAAAAAAN73GUVNE9zlkiAZyTyi1NA-7wdgJCPklED_2O-9Oq7V%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DAG%252F8Awp9MxJXTwEvCSV5Slw5rR8%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FVfs9z%2FbtrsytU7SCz%2FAAAAAAAAAAAAAAAAAAAAAN73GUVNE9zlkiAZyTyi1NA-7wdgJCPklED_2O-9Oq7V%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DWvzNV%252BIYgxAKXG9FktD0W5S%252FD8k%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15739,9 +15739,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15749,7 +15749,7 @@
       "checkedAt": "2026-10-23T14:57:59.729605+00:00",
       "sourceUrl": "https://flameofyou.tistory.com/161"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "archive-6c67907145e7fc1e",
@@ -15768,8 +15768,8 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FK0Q9t%2FbtrgGse9ZCH%2FAAAAAAAAAAAAAAAAAAAAAPN3MqaKQG2LB_ACmVL81MdoagAeaMEfpe_007cKM4Cj%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DVtHCgiVl2fu6xE%252FFDYdD7p8vjj8%253D",
-    "checkedAt": "2026-11-17",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FK0Q9t%2FbtrgGse9ZCH%2FAAAAAAAAAAAAAAAAAAAAAPN3MqaKQG2LB_ACmVL81MdoagAeaMEfpe_007cKM4Cj%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DyjKjloSB7wZn%252Fit7rydgfm%252FRXNw%253D",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-23",
     "tags": [
       "스퀴시",
@@ -15778,9 +15778,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-17"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-archive-article-v1",
@@ -15788,7 +15788,7 @@
       "checkedAt": "2026-10-23T14:58:42.421549+00:00",
       "sourceUrl": "https://flameofyou.tistory.com/100"
     },
-    "lastCheckAttempt": "2026-11-17T03:59:51.986317+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "squishyidea-dumpling-squishy-pdf-pattern",
@@ -15994,8 +15994,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-26",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16007,7 +16008,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "squishyidea-boba-paper-squishy-template",
@@ -16125,8 +16126,9 @@
       "スクイーズ"
     ],
     "health": {
-      "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "status": "unverified",
+      "checkedAt": "2026-12-26",
+      "httpStatus": 402,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-11-16"
     },
@@ -16138,7 +16140,7 @@
       "lastRecheckAt": "2026-11-16T19:43:20.029632+00:00",
       "latestStatus": "needs_review"
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "squishyidea-cute-snack-bag-paper-squishy-template",
@@ -24543,7 +24545,7 @@
     "difficulty": "unknown",
     "access": "free",
     "rights": "source-only",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-26",
     "firstSeenAt": "2026-10-24",
     "sourcePublishedAt": "2023-08-27",
     "tags": [
@@ -24564,9 +24566,9 @@
     ],
     "health": {
       "status": "reachable",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-11-16"
+      "lastConfirmedAt": "2026-12-26"
     },
     "verification": {
       "method": "editorial-browser-product-v1",
@@ -24576,8 +24578,8 @@
       "fileTypes": "Tistory post describes a free squishy pattern, crafting materials, and links to a making video.",
       "detail": "Chrome review: creator’s Tistory post is titled as BT21 and Kirby squishies with shared patterns; the visible body describes BT21, says a pattern and making video are used, and lists transparent tape/coating film and stuffing. The creator requests attribution and prohibits unauthorized reposting, modification and commercial use; footer shows CC BY-NC-SA. Only the creator page is linked; no images or files copied."
     },
-    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrWzLh%2Fbtssk2bmBiJ%2FAAAAAAAAAAAAAAAAAAAAAPyBHcOLtbQNaot1FVpBbJeEEOFPrT0EbXA59FUIQr9S%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DwYPbe15J2FmBuN6LblG2c%252FSbnb8%253D",
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrWzLh%2Fbtssk2bmBiJ%2FAAAAAAAAAAAAAAAAAAAAAPyBHcOLtbQNaot1FVpBbJeEEOFPrT0EbXA59FUIQr9S%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DZEn4F2cznqLh0M5s0DQ8ZcB0FKA%253D",
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "youtube-fGSnLOqGwP0",
@@ -24628,8 +24630,7 @@
     ],
     "health": {
       "status": "unverified",
-      "checkedAt": "2026-11-16",
-      "httpStatus": 429,
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:18:04.953Z"
     },
@@ -24641,7 +24642,7 @@
       "fileTypes": "Creator video page; description says the free printable download link is on the creator’s blog.",
       "detail": "Pinterest pin led to the creator’s YouTube tutorial, whose title and description identify a free pattern and a transparent character box made with OHP film and stuffing. The video description links onward to the creator’s Naver blog; that downstream page was not reviewed, so the catalog links to the verified video only and does not guarantee the file’s current availability. No assets copied."
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "youtube-yul-house-squishy-book",
@@ -24689,8 +24690,7 @@
     ],
     "health": {
       "status": "unverified",
-      "checkedAt": "2026-11-16",
-      "httpStatus": 429,
+      "checkedAt": "2026-12-26",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:18:04.953Z"
     },
@@ -24702,7 +24702,7 @@
       "fileTypes": "Creator video page; its description links to a Naver blog and says the download password appears in the video.",
       "detail": "Pinterest pin led to the creator’s YouTube tutorial for a house-themed squishy book with bathroom/skincare, dressing and bedtime play. The video description identifies a pattern-sharing page and says the download password is shown in the video. That downstream Naver page was not reviewed; catalog links to the accessible creator video only. No assets copied."
     },
-    "lastCheckAttempt": "2026-11-16T19:43:20.029632+00:00"
+    "lastCheckAttempt": "2026-12-26T15:46:26.715766+00:00"
   },
   {
     "id": "etsy-4599014654",
@@ -29309,5 +29309,44 @@
       "latestStatus": "verified"
     },
     "lastCheckAttempt": "2026-12-24T16:38:31.508116+00:00"
+  },
+  {
+    "id": "feed-e9b39af7b4fa3e69",
+    "title": {
+      "ko": "크리스마스 에디션 버터 종이스퀴시 무료도안 종스 만들기 버터 스퀴시",
+      "en": "크리스마스 에디션 버터 종이스퀴시 무료도안 종스 만들기 버터 스퀴시",
+      "ja": "크리스마스 에디션 버터 종이스퀴시 무료도안 종스 만들기 버터 스퀴시"
+    },
+    "titleLanguage": "ko",
+    "urls": {
+      "ko": "https://chohwa.tistory.com/432"
+    },
+    "creator": "쪼앙랜드 · zzoangland",
+    "kind": "external",
+    "category": "seasonal",
+    "difficulty": "unknown",
+    "access": "free",
+    "rights": "source-only",
+    "thumbnail": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FccwwC2%2FdJMcabfBPZB%2FAAAAAAAAAAAAAAAAAAAAAIvqFapdHz57QSmYhtbZjN3MtEmDX3OTF1YqUnf7n0Cy%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DaSVOs%252B2QMh9NXe5b5CbWa8%252FiNSY%253D",
+    "checkedAt": "2026-12-26",
+    "firstSeenAt": "2026-12-26",
+    "sourcePublishedAt": "Fri, 25 Dec 2026 14:06:37 +0900",
+    "tags": [
+      "스퀴시",
+      "squishy",
+      "スクイーズ"
+    ],
+    "health": {
+      "status": "reachable",
+      "checkedAt": "2026-12-26",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-26"
+    },
+    "verification": {
+      "method": "approved-feed-and-article-v1",
+      "sourceId": "zzoangland",
+      "checkedAt": "2026-12-26T15:49:53.464926+00:00",
+      "sourceUrl": "https://chohwa.tistory.com/432"
+    }
   }
 ]
