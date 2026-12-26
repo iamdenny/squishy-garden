@@ -60,3 +60,6 @@
 .hero-cross-card>span:last-child{margin-left:auto}
 .hero-cross-icon{font-size:24px}
 @media(max-width:760px){.hero-cross{grid-template-columns:1fr}}
+
+.home-steps{margin:14px 0 4px;padding-left:20px;color:var(--muted);font-size:13px;line-height:1.9}
+.guide-banner .collection-links{margin-top:14px}
