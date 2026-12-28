@@ -1,88 +1,91 @@
 {
-  "lastSuccessfulCheck": "2026-12-28T01:22:25.663755+00:00",
+  "lastSuccessfulCheck": "2026-12-28T20:11:16.541407+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "feed-e9b39af7b4fa3e69",
+      "id": "feed-052807edcddea429",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-b3b560119fc72bc9",
+      "id": "feed-059b65a2316fc62c",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-be1df6979938a709",
+      "id": "feed-0750fb9a11288bce",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-dd0f0f9ac49b2edd",
+      "id": "feed-0966154a08990125",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-de3ec61e554e6e12",
+      "id": "feed-0996fba7db8c2fd3",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-e7ebb3feba227c65",
+      "id": "feed-0a5b8b4b673b36c8",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-f344324f6edea9c5",
+      "id": "feed-0a80b3c1176f4fb2",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-f550ba4edf71e814",
+      "id": "feed-0afb491d82071f9e",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "archive-f9d484611562826b",
-      "status": "reachable",
+      "id": "etsy-4445166126",
+      "status": "unverified",
       "checkedAt": "2026-12-28",
+      "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-28"
+      "lastConfirmedAt": "2026-10-24T13:32:15Z"
     },
     {
-      "id": "cubimini-paper-squishmallows",
-      "status": "reachable",
+      "id": "etsy-4454785176",
+      "status": "unverified",
       "checkedAt": "2026-12-28",
+      "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-28"
+      "lastConfirmedAt": "2026-10-24T08:33:46Z"
     },
     {
-      "id": "ddany-dubai-chocolate",
-      "status": "reachable",
+      "id": "etsy-4515746582",
+      "status": "unverified",
       "checkedAt": "2026-12-28",
+      "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-12-28"
+      "lastConfirmedAt": "2026-10-24T13:32:15Z"
     },
     {
-      "id": "etsy-1686628371",
+      "id": "etsy-4523872697",
       "status": "unverified",
       "checkedAt": "2026-12-28",
       "httpStatus": 403,
@@ -90,89 +93,84 @@
       "lastConfirmedAt": "2026-10-24T14:04:46Z"
     },
     {
-      "id": "etsy-4448781996",
-      "status": "unverified",
-      "checkedAt": "2026-12-28",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-23T15:32:40.883Z"
-    },
-    {
-      "id": "etsy-4450326805",
-      "status": "unverified",
-      "checkedAt": "2026-12-28",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-23T15:28:55.118Z"
-    },
-    {
-      "id": "etsy-4584202978",
-      "status": "unverified",
-      "checkedAt": "2026-12-28",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T07:52:36Z"
-    },
-    {
-      "id": "etsy-4585556941",
-      "status": "unverified",
-      "checkedAt": "2026-12-28",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-23"
-    },
-    {
-      "id": "etsy-4599005209",
-      "status": "unverified",
-      "checkedAt": "2026-12-28",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-23T15:33:21.410Z"
-    },
-    {
-      "id": "feed-00eb8e7f187c07e1",
+      "id": "feed-0c52efd6a5e7a24e",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-0141a4579a2b7b8d",
+      "id": "feed-0d4988c1310c16e7",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-0297640606630384",
+      "id": "feed-0d68890c01140e29",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-02c62541f9340a46",
+      "id": "feed-0d92eaec2c0e6873",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-03ca97a29606b9be",
+      "id": "feed-0eb60b570cbaa6c6",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-040bef27191d000f",
+      "id": "feed-0f1fb6a7812ebb7e",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-12-28"
     },
     {
-      "id": "feed-0447c418ebfcc87a",
+      "id": "feed-103d0c5cee7dff7c",
+      "status": "reachable",
+      "checkedAt": "2026-12-28",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-28"
+    },
+    {
+      "id": "feed-10e94512a36bac1e",
+      "status": "reachable",
+      "checkedAt": "2026-12-28",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-28"
+    },
+    {
+      "id": "feed-11792fec8d536ecc",
+      "status": "reachable",
+      "checkedAt": "2026-12-28",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-28"
+    },
+    {
+      "id": "feed-134476118dd588c4",
+      "status": "reachable",
+      "checkedAt": "2026-12-28",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-28"
+    },
+    {
+      "id": "feed-1465f8c2b292a3c9",
+      "status": "reachable",
+      "checkedAt": "2026-12-28",
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-12-28"
+    },
+    {
+      "id": "feed-158df333d384966c",
       "status": "reachable",
       "checkedAt": "2026-12-28",
       "lastConfirmedStatus": "reachable",
@@ -181,7 +179,7 @@
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-28T01:22:25.663755+00:00",
+  "lastAttempt": "2026-12-28T20:11:16.541407+00:00",
   "primaryStatus": "reachable",
   "partialFailure": true
 }
