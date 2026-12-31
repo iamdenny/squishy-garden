@@ -63,3 +63,12 @@
 
 .home-steps{margin:14px 0 4px;padding-left:20px;color:var(--muted);font-size:13px;line-height:1.9}
 .guide-banner .collection-links{margin-top:14px}
+
+.my-collection{max-width:1244px;margin:0 auto 10px;padding:6px 0 26px}
+.my-collection .section-heading p:not(.eyebrow){font-size:13px;margin-top:8px}
+.my-row{margin-top:22px}
+.my-row h3{font-size:16px;margin-bottom:12px}
+.my-cards{display:flex;gap:16px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x proximity}
+.my-cards .card{flex:0 0 190px;scroll-snap-align:start}
+@media(max-width:1320px){.my-collection{margin-left:38px;margin-right:38px}}
+@media(max-width:700px){.my-collection{margin:0 20px 4px}.my-cards .card{flex-basis:150px}.my-row h3{font-size:15px}}
