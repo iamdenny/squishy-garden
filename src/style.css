@@ -72,3 +72,6 @@
 .my-cards .card{flex:0 0 190px;scroll-snap-align:start}
 @media(max-width:1320px){.my-collection{margin-left:38px;margin-right:38px}}
 @media(max-width:700px){.my-collection{margin:0 20px 4px}.my-cards .card{flex-basis:150px}.my-row h3{font-size:15px}}
+
+.my-share{margin-left:auto;text-align:right}.my-share button{font-size:12px;padding:9px 16px;background:transparent;white-space:nowrap}.my-share .shared-collection-note{font-size:12px;margin-top:8px}
+@media(max-width:700px){.my-collection .section-heading{flex-wrap:wrap}.my-share{margin-left:0;text-align:left;margin-top:12px}}
