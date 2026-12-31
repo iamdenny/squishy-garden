@@ -1,197 +1,195 @@
 {
-  "lastSuccessfulCheck": "2026-12-30T17:10:07.574139+00:00",
+  "lastSuccessfulCheck": "2026-12-31T01:46:04.175415+00:00",
   "source": "https://hyeriming.com/ko/squishy/",
   "listings": 255,
   "detailChecks": 12,
   "otherSourceChecks": [
     {
-      "id": "etsy-4542996034",
+      "id": "etsy-4558445489",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:37:44.797Z"
+      "lastConfirmedAt": "2026-10-24T08:30:23Z"
     },
     {
-      "id": "etsy-4545299031",
+      "id": "etsy-4558899773",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:12:03Z"
-    },
-    {
-      "id": "etsy-4545552140",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:14:02.362Z"
     },
     {
-      "id": "etsy-4545677242",
+      "id": "etsy-4560490050",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T14:04:46Z"
-    },
-    {
-      "id": "etsy-4546591962",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:14:02.362Z"
     },
     {
-      "id": "etsy-4547163338",
+      "id": "etsy-4561324519",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:29:30Z"
+      "lastConfirmedAt": "2026-10-24"
     },
     {
-      "id": "etsy-4548085465",
+      "id": "etsy-4562446980",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T14:10:58.641Z"
+      "lastConfirmedAt": "2026-10-24T08:11:09Z"
     },
     {
-      "id": "etsy-4548737595",
+      "id": "etsy-4564707434",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:14:04Z"
+      "lastConfirmedAt": "2026-10-24T13:29:03Z"
     },
     {
-      "id": "etsy-4549300713",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
+      "id": "feed-35e933b3aaeb1bc3",
+      "status": "reachable",
+      "checkedAt": "2026-12-31",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:29:01Z"
+      "lastConfirmedAt": "2026-12-31"
     },
     {
-      "id": "etsy-4549761157",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
+      "id": "feed-fba5f3166cb23d6c",
+      "status": "reachable",
+      "checkedAt": "2026-12-31",
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T14:15:48.546Z"
+      "lastConfirmedAt": "2026-12-31"
     },
     {
-      "id": "etsy-4550147131",
+      "id": "etsy-4565091572",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T14:15:48.546Z"
-    },
-    {
-      "id": "etsy-4551408914",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:04:46Z"
     },
     {
-      "id": "etsy-4551437195",
+      "id": "etsy-4567247134",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T13:32:15Z"
+      "lastConfirmedAt": "2026-10-24T14:04:46Z"
     },
     {
-      "id": "etsy-4552894219",
+      "id": "etsy-4568342499",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 403,
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-10-24T14:14:02.362Z"
+    },
+    {
+      "id": "etsy-4568530644",
+      "status": "unverified",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 403,
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-10-24T08:41:13.705Z"
+    },
+    {
+      "id": "etsy-4570738973",
+      "status": "unverified",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:20:36.601Z"
     },
     {
-      "id": "etsy-4553048122",
+      "id": "etsy-4572022682",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 403,
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-10-24"
+    },
+    {
+      "id": "etsy-4572024928",
+      "status": "unverified",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 403,
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-10-24T14:20:36.601Z"
+    },
+    {
+      "id": "etsy-4572924242",
+      "status": "unverified",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T13:44:02Z"
     },
     {
-      "id": "etsy-4553527065",
+      "id": "etsy-4573418862",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T14:04:46Z"
+      "lastConfirmedAt": "2026-10-24T08:16:26Z"
     },
     {
-      "id": "etsy-4553777799",
+      "id": "etsy-4573585708",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:30:53Z"
-    },
-    {
-      "id": "etsy-4554069310",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
-      "httpStatus": 403,
-      "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:29:55Z"
-    },
-    {
-      "id": "etsy-4555408442",
-      "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:20:36.601Z"
     },
     {
-      "id": "etsy-4555462679",
+      "id": "etsy-4574042708",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24T08:11:35Z"
+      "lastConfirmedAt": "2026-10-24T14:14:02.362Z"
     },
     {
-      "id": "etsy-4556864462",
+      "id": "etsy-4574190078",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24T14:04:46Z"
     },
     {
-      "id": "etsy-4557009962",
+      "id": "etsy-4574767202",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 403,
+      "lastConfirmedStatus": "reachable",
+      "lastConfirmedAt": "2026-10-24T08:10:02Z"
+    },
+    {
+      "id": "etsy-4575451454",
+      "status": "unverified",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24"
     },
     {
-      "id": "etsy-4557891064",
+      "id": "etsy-4575780665",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
-      "lastConfirmedAt": "2026-10-24"
+      "lastConfirmedAt": "2026-10-24T13:32:15Z"
     },
     {
-      "id": "etsy-4558051757",
+      "id": "etsy-4575819253",
       "status": "unverified",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "httpStatus": 403,
       "lastConfirmedStatus": "reachable",
       "lastConfirmedAt": "2026-10-24"
@@ -199,7 +197,7 @@
   ],
   "schedule": "Daily 06:23 Asia/Seoul",
   "scope": "Approved source catalog names and links; rotating detail checks; no pattern redistribution.",
-  "lastAttempt": "2026-12-30T17:10:07.574139+00:00",
+  "lastAttempt": "2026-12-31T01:46:04.175415+00:00",
   "primaryStatus": "reachable",
   "partialFailure": true
 }
