@@ -214,3 +214,10 @@ footer small{font-size:12px;color:#86868b}
   button:active,.button:active,.card:hover,.hero-cross-card:hover{transform:none}
 }
 @media print{body{background:#fff}}
+
+/* 오늘의 도안 (2027-01-02): 신규 방문자가 895개 중 먼저 볼 3개를 매일 회전 */
+.today-picks{max-width:1244px;margin:0 auto;padding:34px 0 8px}
+.today-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.today-more{font-size:13px;font-weight:600;white-space:nowrap}
+@media(max-width:1320px){.today-picks{margin-left:38px;margin-right:38px}}
+@media(max-width:700px){.today-picks{margin:0 20px;padding-top:26px}.today-cards{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}.today-cards .card{flex:0 0 72%;scroll-snap-align:start}.today-picks .section-heading{flex-wrap:wrap;gap:10px}}
